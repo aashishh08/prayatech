@@ -1,0 +1,45 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Acme&family=Alata&family=Archivo:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Nanum+Myeongjo:wght@400;700;800&display=swap"); */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+* {
+  font-family: "Outfit", sans-serif !important;
+}
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #1d1e20 !important;
+  /* font-family: "Acme", sans-serif; */
+  /* font-family: "Alata", sans-serif; */
+  /* font-family: "Archivo", sans-serif; */
+  /* font-family: "Cormorant Garamond", serif; */
+  /* font-family: "Nanum Myeongjo", serif; */
+}
+.main-header {
+  display: flex !important;
+  justify-content: space-between !important;
+}
+.main-footer {
+  display: flex !important;
+  justify-content: center !important;
+}
+.main-navbar {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+}
+#round-image {
+  border-radius: 50%; /* Make the image round */
+  animation: rotate 4s linear infinite; /* Add a rotating animation */
+}
+.blur {
+  filter: blur(8px);
+  -webkit-filter: blur(8px);
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

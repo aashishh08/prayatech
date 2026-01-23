@@ -1,0 +1,11 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+    <channel>
+        <title>Travel Guider - tool that helps travelers plan their trip</title>
+        <description>Travel Guider is an tool that helps travelers plan their itinerary by providing comprehensive information about tourist destinations, activities, and We also help users find the best hotels and restaurants</description>
+        <language>en-us</language>
+        <item>
+            <title>Place Itinerary</title>
+            <description>Travel Guider is an tool that helps travelers plan their itinerary by providing comprehensive information about tourist destinations, activities, and We also help users find the best hotels and restaurants</description>
+        </item>
+    </channel>
+</rss>
