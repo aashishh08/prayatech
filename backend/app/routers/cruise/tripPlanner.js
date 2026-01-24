@@ -19,23 +19,75 @@ router.post("/generate-trip", async (req, res, next) => {
 
         const openai = new OpenAI({ apiKey: config.OPENAI_KEY });
 
+        const cleanJSON = (text) => {
+            return text.replace(/```json\n?|```/g, '').trim();
+        };
+
+        // Step 0: Validate Destination (US Only)
+        const validationPrompt = `Determine if the destination "${destination}" is a location within the United States of America. 
+        
+        Return ONLY a JSON object:
+        {
+            "isUS": boolean,
+            "message": "If not US, write a polite refusal message explaining you can only help with trips within American states. If US, leave empty."
+        }`;
+
+        const validationResponse = await openai.chat.completions.create({
+            model: "gpt-4-turbo",
+            messages: [{ role: "user", content: validationPrompt }],
+            temperature: 0,
+            max_tokens: 150,
+        });
+
+        const validationResult = JSON.parse(cleanJSON(validationResponse.choices[0].message.content));
+
+        if (!validationResult.isUS) {
+            // Return 200 with refusal flag so frontend handles it gracefully
+            return Response(res, 200, validationResult.message, { isRefusal: true });
+        }
+
         // Step 1: Get RV inventory
         const inventory = await getInventory();
 
-        // Step 2: Determine best RV based on trip parameters
-        const rvRecommendationPrompt = `Based on these trip details:
-- Destination: ${destination}
+        // Helper: Parse 'Sleeps X' from details string
+        const getCapacity = (details) => {
+            const match = details.match(/Sleeps\s+(\d+)/i);
+            return match ? parseInt(match[1], 10) : 0;
+        };
+
+        const requestedTravelers = parseInt(travelers || 2, 10);
+
+        // Filter: Keep only RVs with Capacity >= Requested Travelers
+        let validInventory = inventory.filter(rv => getCapacity(rv.details) >= requestedTravelers);
+
+        // Fallback: If no RV fits, use the largest available ones from original inventory
+        if (validInventory.length === 0) {
+            console.log("No RVs found with sufficient capacity. Using full inventory.");
+            validInventory = inventory.sort((a, b) => getCapacity(b.details) - getCapacity(a.details));
+        }
+
+        // Step 2: Determine best RV based on Proximity and Capacity
+        // We pass the filtered list to the AI to do the "Distance" calculation since it's good at geography.
+        const rvRecommendationPrompt = `Context: A user is planning a trip to ${destination}.
+User Needs:
+- Travelers: ${requestedTravelers}
 - Duration: ${days} days
 - Trip Type: ${tripType || 'leisure'}
-- Number of Travelers: ${travelers || 2}
 
-Available RVs:
-${inventory.map((rv, idx) => `${idx + 1}. ${rv.title} - ${rv.price} - ${rv.location} - ${rv.details}`).join('\n')}
+Available RVs (Filtered by Capacity):
+${validInventory.map((rv, idx) => `${idx + 1}. [ID: ${rv.id}] ${rv.title} 
+   - Location: ${rv.location} 
+   - Price: ${rv.price} 
+   - Specs: ${rv.details}`).join('\n')}
 
-Recommend the BEST RV from the list above. Return ONLY a JSON object:
+Task:
+1. Identify the RV from the list above that is geographically CLOSEST to "${destination}". priority is PROXIMITY.
+2. If multiple are close, choose the best value.
+
+Return ONLY a JSON object:
 {
-  "recommendedRvId": "rv-X",
-  "reason": "Brief explanation why this RV is perfect for this trip (50 words)"
+  "recommendedRvId": "ID of the best RV",
+  "reason": "Explain why this is the best choice (focusing on how close it is to the destination and its amenities)."
 }`;
 
         const rvRecommendation = await openai.chat.completions.create({
@@ -49,7 +101,7 @@ Recommend the BEST RV from the list above. Return ONLY a JSON object:
         let recommendationReason = "";
 
         try {
-            const rvResponse = JSON.parse(rvRecommendation.choices[0].message.content);
+            const rvResponse = JSON.parse(cleanJSON(rvRecommendation.choices[0].message.content));
             recommendedRV = inventory.find(rv => rv.id === rvResponse.recommendedRvId);
             recommendationReason = rvResponse.reason;
         } catch (err) {
@@ -130,7 +182,7 @@ Return ONLY valid JSON:
         };
 
         try {
-            tripInfo = JSON.parse(titleResponse.choices[0].message.content);
+            tripInfo = JSON.parse(cleanJSON(titleResponse.choices[0].message.content));
         } catch (err) {
             console.log("Using fallback trip info");
         }

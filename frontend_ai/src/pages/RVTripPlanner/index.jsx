@@ -13,6 +13,7 @@ const RVTripPlanner = () => {
 
     const [loading, setLoading] = useState(false);
     const [tripResult, setTripResult] = useState(null);
+    const [errorMessage, setErrorMessage] = useState('');
 
     const tripTypes = [
         { value: 'leisure', label: '🌴 Leisure', icon: '🌴' },
@@ -27,6 +28,7 @@ const RVTripPlanner = () => {
             ...prev,
             [name]: value,
         }));
+        setErrorMessage(''); // Clear error when user types
     };
 
     const handleTripTypeSelect = (type) => {
@@ -38,19 +40,27 @@ const RVTripPlanner = () => {
 
     const handleGenerateTrip = async () => {
         if (!formData.destination || !formData.days) {
-            alert('Please enter destination and number of days');
+            setErrorMessage('Please enter destination and number of days');
             return;
         }
 
         setLoading(true);
         setTripResult(null);
+        setErrorMessage('');
 
         try {
             const response = await axios.post(`${CONFIG.BACKEND_URL}/cruise/generate-trip`, formData);
-            setTripResult(response.data.data);
+            const responseData = response.data;
+
+            if (responseData.data?.isRefusal) {
+                setErrorMessage(responseData.message);
+            } else {
+                setTripResult(responseData.data);
+            }
         } catch (error) {
             console.error('Error generating trip:', error);
-            alert('Failed to generate trip. Please try again.');
+            const msg = error.response?.data?.message || 'Failed to generate trip. Please try again.';
+            setErrorMessage(msg);
         } finally {
             setLoading(false);
         }
@@ -80,6 +90,12 @@ const RVTripPlanner = () => {
                     </div>
 
                     <div className="planner-form">
+                        {errorMessage && (
+                            <div className="error-message-banner">
+                                ⚠️ {errorMessage}
+                            </div>
+                        )}
+
                         {/* Destination */}
                         <div className="form-group">
                             <label>📍 Where do you want to go?</label>
