@@ -31,7 +31,8 @@ const AppRouter = () => {
   return (
     <MainLayout>
       <Routes>
-        <Route path="/" element={<HomePage />} />
+        <Route path="/" element={<CruiseHome />} />
+        <Route path="/beta-home" element={<HomePage />} />
         <Route path="/cruise-landing" element={<CruiseHome />} />
         <Route path="/going-with" element={<GoingWith />} />
         <Route path="/trip-type" element={<TripType />} />
