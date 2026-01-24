@@ -15,6 +15,8 @@ import AssistantGPT from "pages/AssistantGPT/index";
 import CruiseAmerica from "pages/CruiseAmerica/index";
 import RVTripPlanner from "pages/RVTripPlanner/index";
 
+import CruiseHome from "pages/CruiseHome/index";
+
 const AppRouter = () => {
   const dispatch = useDispatch();
   const { error } = useSelector((state) => state.error);
@@ -30,6 +32,7 @@ const AppRouter = () => {
     <MainLayout>
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/cruise-landing" element={<CruiseHome />} />
         <Route path="/going-with" element={<GoingWith />} />
         <Route path="/trip-type" element={<TripType />} />
         <Route path="/itinerary" element={<ItineraryResponse />} />

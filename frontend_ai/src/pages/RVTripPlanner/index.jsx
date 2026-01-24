@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import axios from 'axios';
 import { CONFIG } from '../../config/config';
 import './RVTripPlanner.css';
+import cruiseLogo from '../../assets/cruise_logo.png';
 
 const RVTripPlanner = () => {
     const [formData, setFormData] = useState({
@@ -82,7 +83,8 @@ const RVTripPlanner = () => {
                 /* Planning Form */
                 <div className="planner-form-container">
                     <div className="planner-header">
-                        <h1>🚐 Plan Your RV Adventure</h1>
+                        <img src={cruiseLogo} alt="Cruise America" className="planner-logo" />
+                        <h1>Plan Your RV Adventure</h1>
                         <p>Tell us about your dream road trip, and we'll create a custom itinerary with the perfect RV</p>
                         <a href="/cruise-america" className="browse-rvs-link">
                             ← Browse All RVs
@@ -211,7 +213,7 @@ const RVTripPlanner = () => {
                         <div className="recommended-rv-card">
                             <div className="rv-image-large">
                                 <img
-                                    src={tripResult.recommendedRV.image || 'https://via.placeholder.com/600x400'}
+                                    src={tripResult.recommendedRV.image || 'https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600'}
                                     alt={tripResult.recommendedRV.title}
                                 />
                                 <div className="rv-badge">Recommended</div>

@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { CONFIG } from '../../config/config';
 import './CruiseAmerica.css';
+import cruiseLogo from '../../assets/cruise_logo.png';
 
 const CruiseAmerica = () => {
     const [inventory, setInventory] = useState([]);
@@ -130,7 +131,7 @@ const CruiseAmerica = () => {
             {/* Header */}
             <header className="cruise-header">
                 <div className="cruise-header-content">
-                    <h1>🚐 Cruise America RV Sales</h1>
+                    <img src={cruiseLogo} alt="Cruise America" className="cruise-logo-header" />
                     <p>Find your perfect pre-loved RV with AI-powered assistance</p>
                     <a href="/rv-trip-planner" className="trip-planner-link">
                         ✨ Plan Your RV Trip with AI →
@@ -174,7 +175,7 @@ const CruiseAmerica = () => {
                                     onClick={() => handleRVClick(rv)}
                                 >
                                     <div className="rv-image">
-                                        <img src={rv.image || 'https://via.placeholder.com/400x250'} alt={rv.title} />
+                                        <img src={rv.image || 'https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=400'} alt={rv.title} />
                                     </div>
                                     <div className="rv-details">
                                         <h3>{rv.title}</h3>

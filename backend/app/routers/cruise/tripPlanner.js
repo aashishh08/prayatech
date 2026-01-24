@@ -58,36 +58,38 @@ router.post("/generate-trip", async (req, res, next) => {
         const requestedTravelers = parseInt(travelers || 2, 10);
 
         // Filter: Keep only RVs with Capacity >= Requested Travelers
-        let validInventory = inventory.filter(rv => getCapacity(rv.details) >= requestedTravelers);
+        // OLD LOGIC: let validInventory = inventory.filter(rv => getCapacity(rv.details) >= requestedTravelers);
+        // NEW LOGIC: Priority is Proximity. We pass all RVs to AI.
+        // We still sort by capacity just so larger ones appear first in the list if locations are ambiguous, 
+        // but we rely on AI for the "Nearest" check.
 
-        // Fallback: If no RV fits, use the largest available ones from original inventory
-        if (validInventory.length === 0) {
-            console.log("No RVs found with sufficient capacity. Using full inventory.");
-            validInventory = inventory.sort((a, b) => getCapacity(b.details) - getCapacity(a.details));
-        }
-
-        // Step 2: Determine best RV based on Proximity and Capacity
-        // We pass the filtered list to the AI to do the "Distance" calculation since it's good at geography.
+        // Step 2: Determine best RV based on Proximity (Priority #1)
         const rvRecommendationPrompt = `Context: A user is planning a trip to ${destination}.
 User Needs:
 - Travelers: ${requestedTravelers}
 - Duration: ${days} days
 - Trip Type: ${tripType || 'leisure'}
 
-Available RVs (Filtered by Capacity):
-${validInventory.map((rv, idx) => `${idx + 1}. [ID: ${rv.id}] ${rv.title} 
+Available RVs:
+${inventory.map((rv, idx) => {
+            const caps = getCapacity(rv.details);
+            const capStatus = caps < requestedTravelers ? `(⚠️ Low Capacity: Sleeps ${caps})` : `(Capacity OK: Sleeps ${caps})`;
+            return `${idx + 1}. [ID: ${rv.id}] ${rv.title} 
    - Location: ${rv.location} 
-   - Price: ${rv.price} 
-   - Specs: ${rv.details}`).join('\n')}
+   - Specs: ${rv.details} ${capStatus}
+   - Price: ${rv.price}`;
+        }).join('\n')}
 
 Task:
-1. Identify the RV from the list above that is geographically CLOSEST to "${destination}". priority is PROXIMITY.
-2. If multiple are close, choose the best value.
+1. Identify the RV from the list above that is geographically CLOSEST to "${destination}". 
+   - PROXIMITY IS THE #1 PRIORITY. Even if capacity is low, pick the closest one.
+2. If the closest RV has insufficient capacity (marked "Low Capacity"), you MUST explicitly mention this in the 'reason'.
+   - Example: "This is the closest option, available in [Location], but note that it only sleeps [X]..."
 
 Return ONLY a JSON object:
 {
   "recommendedRvId": "ID of the best RV",
-  "reason": "Explain why this is the best choice (focusing on how close it is to the destination and its amenities)."
+  "reason": "Explain the choice. Mentions proximity. MUST Include capacity warning if applicable."
 }`;
 
         const rvRecommendation = await openai.chat.completions.create({
@@ -121,35 +123,51 @@ Trip Details:
 REQUIREMENTS:
 - Include 3-4 activities per day
 - Suggest RV-friendly campgrounds for each night
-- Include meal suggestions (breakfast, lunch, dinner)
-- Add travel times between locations
-- Consider the RV size (${recommendedRV?.details || '25ft'}) for parking and routes
+- Include meal suggestions
+- Add travel times and specific RV parking notes
 
 FORMAT (strict HTML):
-<h2>Day 1: [Title]</h2>
-<h3>Morning: [Activity Name]</h3>
-<ul>
-  <li>Time: 8:00 AM</li>
-  <li>Location: [Specific Place]</li>
-  <li>Travel Time: 15 minutes by RV</li>
-  <li>Notes: [RV parking info]</li>
-</ul>
+For each activity/stop, use this EXACT structure:
 
-<h3>Breakfast at [Restaurant Name]</h3>
-<ul>
-  <li>Time: 10:00 AM</li>
-  <li>Location: [Restaurant]</li>
-  <li>RV Parking: Available/Street parking</li>
-</ul>
+<div class="day-section">
+  <h2>Day X: [Title]</h2>
+  
+  <div class="activity-card">
+    <div class="activity-info">
+        <h3>Morning: [Activity Name]</h3>
+        <ul>
+            <li><strong>Time:</strong> 8:00 AM</li>
+            <li><strong>Location:</strong> [Specific Place Name]</li>
+            <li><strong>Travel:</strong> [Time] by RV</li>
+            <li><strong>Notes:</strong> [Parking/Tips]</li>
+        </ul>
+        <a href="https://www.google.com/maps/search/?api=1&query=[Specific Place Name]" target="_blank" class="direction-btn">📍 Get Directions</a>
+    </div>
+    <div class="activity-image-container">
+        <!-- Using Bing Image Search Thumbnails for highly relevant, search-based images -->
+        <img src="https://tse2.mm.bing.net/th?q=[Specific Place Name]%20[Destination]&w=800&h=600&c=7&rs=1&p=0" alt="[Activity Name]" loading="lazy" />
+    </div>
+  </div>
 
-<h3>Overnight: [Campground Name]</h3>
-<ul>
-  <li>Location: [Campground]</li>
-  <li>Amenities: Full hookups, WiFi, Showers</li>
-  <li>Cost: ~$40-60/night</li>
-</ul>
+  <!-- Repeat "activity-card" structure for Lunch, Afternoon, Dinner, Overnight -->
 
-Continue for all ${days} days.`;
+  <div class="activity-card">
+    <div class="activity-info">
+        <h3>Overnight: [Campground Name]</h3>
+        <ul>
+            <li><strong>Location:</strong> [Campground]</li>
+            <li><strong>Amenities:</strong> Hookups, WiFi</li>
+            <li><strong>Cost:</strong> ~$45/night</li>
+        </ul>
+        <a href="https://www.google.com/maps/search/?api=1&query=[Campground Name]" target="_blank" class="direction-btn">📍 Get Directions</a>
+    </div>
+    <div class="activity-image-container">
+        <img src="https://tse2.mm.bing.net/th?q=[Campground Name]%20rv%20camping&w=800&h=600&c=7&rs=1&p=0" alt="[Campground Name]" loading="lazy" />
+    </div>
+  </div>
+</div>
+
+Continue for all ${days} days. Ensure the HTML is valid and clean.`;
 
         const itineraryResponse = await openai.chat.completions.create({
             model: "gpt-4-turbo",
