@@ -1,10 +1,12 @@
 const express = require("express");
 const router = express.Router();
 const chatgpt = require("./chatgpt");
+const cruise = require("./cruise");
 const pdf = require("html-pdf");
 const { Response } = require("../../helpers/response");
 
 router.use("/gpt", chatgpt);
+router.use("/cruise", cruise);
 
 router.post("/generate-pdf", (request, response) => {
   try {

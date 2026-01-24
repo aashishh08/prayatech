@@ -27,7 +27,8 @@
     "nodemailer": "^6.9.1",
     "nodemon": "^2.0.20",
     "openai": "^4.33.0",
-    "pdfkit": "^0.13.0"
+    "pdfkit": "^0.13.0",
+    "puppeteer": "^24.36.0"
   },
   "author": "",
   "license": "ISC"

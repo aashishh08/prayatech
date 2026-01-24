@@ -12,6 +12,8 @@ import GoingWith from "pages/GenerateScreens/GoingWith/index";
 import TripType from "pages/GenerateScreens/TripType/index";
 import ItineraryResponse from "pages/GenerateScreens/ItineraryResponse/index";
 import AssistantGPT from "pages/AssistantGPT/index";
+import CruiseAmerica from "pages/CruiseAmerica/index";
+import RVTripPlanner from "pages/RVTripPlanner/index";
 
 const AppRouter = () => {
   const dispatch = useDispatch();
@@ -33,6 +35,8 @@ const AppRouter = () => {
         <Route path="/itinerary" element={<ItineraryResponse />} />
         <Route path="/assistant" element={<AssistantGPT />} />
         <Route path="/travel-assistant" element={<Assistant />} />
+        <Route path="/cruise-america" element={<CruiseAmerica />} />
+        <Route path="/rv-trip-planner" element={<RVTripPlanner />} />
         <Route path="/logout" element={<Logout />} />
       </Routes>
     </MainLayout>

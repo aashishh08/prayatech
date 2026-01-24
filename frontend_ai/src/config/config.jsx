@@ -4,4 +4,7 @@ export const config = {
   POWERED_BY: "AI Technology",
   LOCATION: "Paris",
   FONTFAMILY: "Inter, system-ui, -apple-system, sans-serif",
+  BACKEND_URL: "http://localhost:2000",
 };
+
+export const CONFIG = config;

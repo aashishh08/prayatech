@@ -1,0 +1,243 @@
+import React, { useState } from 'react';
+import axios from 'axios';
+import { CONFIG } from '../../config/config';
+import './RVTripPlanner.css';
+
+const RVTripPlanner = () => {
+    const [formData, setFormData] = useState({
+        destination: '',
+        days: 3,
+        tripType: 'leisure',
+        travelers: 2,
+    });
+
+    const [loading, setLoading] = useState(false);
+    const [tripResult, setTripResult] = useState(null);
+
+    const tripTypes = [
+        { value: 'leisure', label: '🌴 Leisure', icon: '🌴' },
+        { value: 'adventure', label: '🏔️ Adventure', icon: '🏔️' },
+        { value: 'family', label: '👨‍👩‍👧‍👦 Family', icon: '👨‍👩‍👧‍👦' },
+        { value: 'romantic', label: '💑 Romantic', icon: '💑' },
+    ];
+
+    const handleInputChange = (e) => {
+        const { name, value } = e.target;
+        setFormData((prev) => ({
+            ...prev,
+            [name]: value,
+        }));
+    };
+
+    const handleTripTypeSelect = (type) => {
+        setFormData((prev) => ({
+            ...prev,
+            tripType: type,
+        }));
+    };
+
+    const handleGenerateTrip = async () => {
+        if (!formData.destination || !formData.days) {
+            alert('Please enter destination and number of days');
+            return;
+        }
+
+        setLoading(true);
+        setTripResult(null);
+
+        try {
+            const response = await axios.post(`${CONFIG.BACKEND_URL}/cruise/generate-trip`, formData);
+            setTripResult(response.data.data);
+        } catch (error) {
+            console.error('Error generating trip:', error);
+            alert('Failed to generate trip. Please try again.');
+        } finally {
+            setLoading(false);
+        }
+    };
+
+    const handleStartOver = () => {
+        setTripResult(null);
+        setFormData({
+            destination: '',
+            days: 3,
+            tripType: 'leisure',
+            travelers: 2,
+        });
+    };
+
+    return (
+        <div className="rv-trip-planner">
+            {!tripResult ? (
+                /* Planning Form */
+                <div className="planner-form-container">
+                    <div className="planner-header">
+                        <h1>🚐 Plan Your RV Adventure</h1>
+                        <p>Tell us about your dream road trip, and we'll create a custom itinerary with the perfect RV</p>
+                        <a href="/cruise-america" className="browse-rvs-link">
+                            ← Browse All RVs
+                        </a>
+                    </div>
+
+                    <div className="planner-form">
+                        {/* Destination */}
+                        <div className="form-group">
+                            <label>📍 Where do you want to go?</label>
+                            <input
+                                type="text"
+                                name="destination"
+                                value={formData.destination}
+                                onChange={handleInputChange}
+                                placeholder="e.g., Yellowstone National Park, California Coast..."
+                                className="form-input destination-input"
+                            />
+                        </div>
+
+                        {/* Days */}
+                        <div className="form-group">
+                            <label>📅 How many days?</label>
+                            <div className="days-selector">
+                                {[3, 4, 5, 7, 10].map((day) => (
+                                    <button
+                                        key={day}
+                                        className={`day-btn ${formData.days === day ? 'active' : ''}`}
+                                        onClick={() => setFormData((prev) => ({ ...prev, days: day }))}
+                                    >
+                                        {day} {day === 1 ? 'Day' : 'Days'}
+                                    </button>
+                                ))}
+                                <input
+                                    type="number"
+                                    name="days"
+                                    value={formData.days}
+                                    onChange={handleInputChange}
+                                    min="1"
+                                    max="30"
+                                    className="custom-days-input"
+                                    placeholder="Custom"
+                                />
+                            </div>
+                        </div>
+
+                        {/* Trip Type */}
+                        <div className="form-group">
+                            <label>🎯 What type of trip?</label>
+                            <div className="trip-type-grid">
+                                {tripTypes.map((type) => (
+                                    <button
+                                        key={type.value}
+                                        className={`trip-type-card ${formData.tripType === type.value ? 'active' : ''}`}
+                                        onClick={() => handleTripTypeSelect(type.value)}
+                                    >
+                                        <span className="trip-icon">{type.icon}</span>
+                                        <span className="trip-label">{type.label.replace(/^.+ /, '')}</span>
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+
+                        {/* Travelers */}
+                        <div className="form-group">
+                            <label>👥 Number of travelers</label>
+                            <div className="travelers-selector">
+                                {[1, 2, 3, 4, 5, 6, 7].map((num) => (
+                                    <button
+                                        key={num}
+                                        className={`traveler-btn ${formData.travelers === num ? 'active' : ''}`}
+                                        onClick={() => setFormData((prev) => ({ ...prev, travelers: num }))}
+                                    >
+                                        {num}
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+
+                        {/* Generate Button */}
+                        <button
+                            className="generate-btn"
+                            onClick={handleGenerateTrip}
+                            disabled={loading || !formData.destination}
+                        >
+                            {loading ? (
+                                <>
+                                    <span className="spinner"></span>
+                                    Generating Your Adventure...
+                                </>
+                            ) : (
+                                <>
+                                    ✨ Generate My RV Trip
+                                </>
+                            )}
+                        </button>
+                    </div>
+                </div>
+            ) : (
+                /* Trip Result */
+                <div className="trip-result-container">
+                    {/* Header with Trip Info */}
+                    <div className="result-header">
+                        <button className="back-btn" onClick={handleStartOver}>
+                            ← Plan Another Trip
+                        </button>
+                        <h1>{tripResult.tripInfo.title}</h1>
+                        <p className="trip-description">{tripResult.tripInfo.description}</p>
+                        <div className="trip-meta">
+                            <span>📍 {tripResult.tripDetails.destination}</span>
+                            <span>📅 {tripResult.tripDetails.days} Days</span>
+                            <span>👥 {tripResult.tripDetails.travelers} Travelers</span>
+                            <span>🎯 {tripResult.tripDetails.tripType}</span>
+                        </div>
+                    </div>
+
+                    {/* Recommended RV Card */}
+                    <div className="recommended-rv-section">
+                        <h2>🚐 Your Perfect RV</h2>
+                        <div className="recommended-rv-card">
+                            <div className="rv-image-large">
+                                <img
+                                    src={tripResult.recommendedRV.image || 'https://via.placeholder.com/600x400'}
+                                    alt={tripResult.recommendedRV.title}
+                                />
+                                <div className="rv-badge">Recommended</div>
+                            </div>
+                            <div className="rv-info-large">
+                                <h3>{tripResult.recommendedRV.title}</h3>
+                                <div className="rv-price-large">{tripResult.recommendedRV.price}</div>
+                                <div className="rv-location-large">
+                                    📍 Available in {tripResult.recommendedRV.location}
+                                </div>
+                                <div className="rv-specs-large">{tripResult.recommendedRV.details}</div>
+                                <div className="recommendation-reason">
+                                    <strong>Why this RV?</strong>
+                                    <p>{tripResult.recommendedRV.recommendationReason}</p>
+                                </div>
+                                <button className="contact-btn">Contact Sales</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Itinerary */}
+                    <div className="itinerary-section">
+                        <h2>📋 Your Day-by-Day Itinerary</h2>
+                        <div
+                            className="itinerary-content"
+                            dangerouslySetInnerHTML={{ __html: tripResult.itinerary }}
+                        />
+                    </div>
+
+                    {/* Action Buttons */}
+                    <div className="result-actions">
+                        <button className="action-btn primary" onClick={() => window.print()}>
+                            🖨️ Print Itinerary
+                        </button>
+                        <button className="action-btn secondary" onClick={handleStartOver}>
+                            🔄 Plan Another Trip
+                        </button>
+                    </div>
+                </div>
+            )}
+        </div>
+    );
+};
+
+export default RVTripPlanner;
