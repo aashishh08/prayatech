@@ -4,6 +4,38 @@ import { CONFIG } from '../../config/config';
 import './CruiseAmerica.css';
 import cruiseLogo from '../../assets/cruise_logo.png';
 
+const formatMessage = (content) => {
+    if (!content) return null;
+
+    // Split by lines first to handle bullet points and newlines
+    const lines = content.split('\n');
+
+    return lines.map((line, lineIdx) => {
+        // Handle bold text (**text**)
+        const parts = line.split(/(\*\*.*?\*\*)/g);
+
+        const formattedLine = parts.map((part, partIdx) => {
+            if (part.startsWith('**') && part.endsWith('**')) {
+                return <strong key={partIdx}>{part.slice(2, -2)}</strong>;
+            }
+            // Basic link handling [text](url)
+            const linkMatch = part.match(/\[(.*?)\]\((.*?)\)/);
+            if (linkMatch) {
+                return <a key={partIdx} href={linkMatch[2]} target="_blank" rel="noopener noreferrer">{linkMatch[1]}</a>;
+            }
+            return part;
+        });
+
+        // Add a line break after each line, except the last one
+        return (
+            <span key={lineIdx}>
+                {formattedLine}
+                {lineIdx < lines.length - 1 && <br />}
+            </span>
+        );
+    });
+};
+
 const CruiseAmerica = () => {
     const [inventory, setInventory] = useState([]);
     const [filteredInventory, setFilteredInventory] = useState([]);
@@ -340,7 +372,7 @@ const CruiseAmerica = () => {
                         <div className="chat-messages">
                             {chatMessages.map((msg, idx) => (
                                 <div key={idx} className={`chat-message ${msg.role}`}>
-                                    <div className="message-content">{msg.content}</div>
+                                    <div className="message-content">{formatMessage(msg.content)}</div>
                                 </div>
                             ))}
                             {chatLoading && (
