@@ -35,36 +35,49 @@ const scrapeCruiseAmericaInventory = async () => {
             timeout: 60000,
         });
 
-        // Wait for the inventory to load (adjust selector based on actual page structure)
+        // Wait for the inventory to load - wait for actual results, not skeletons
         console.log("⏳ Waiting for inventory to load...");
-        await new Promise(resolve => setTimeout(resolve, 5000)); // Give time for dynamic content
+        await page.waitForSelector('.result--item', { timeout: 15000 });
 
-        // Extract RV data
+        // Additional wait for all content to render
+        await new Promise(resolve => setTimeout(resolve, 3000));
+
+        // Extract RV data using correct selectors
         const rvData = await page.evaluate(() => {
             const listings = [];
-
-            // Try to find RV cards/listings (adjust selectors based on actual DOM)
-            const rvCards = document.querySelectorAll('[class*="vehicle"], [class*="inventory"], [class*="listing"]');
+            const rvCards = document.querySelectorAll('.result--item');
 
             rvCards.forEach((card, index) => {
                 try {
-                    // Extract data from each card
-                    const title = card.querySelector('h2, h3, [class*="title"], [class*="model"]')?.textContent?.trim() || '';
-                    const price = card.querySelector('[class*="price"]')?.textContent?.trim() || '';
-                    const location = card.querySelector('[class*="location"], [class*="city"]')?.textContent?.trim() || '';
-                    const image = card.querySelector('img')?.src || '';
-                    const details = card.querySelector('[class*="details"], [class*="specs"]')?.textContent?.trim() || '';
+                    // Extract data from each card using actual selectors
+                    const titleEl = card.querySelector('.result--title span[aria-hidden="true"]');
+                    const priceEl = card.querySelector('.rv-sale-price');
+                    const yearEl = card.querySelector('.year');
+                    const locationEl = card.querySelector('.location span');
+                    const mileageEl = card.querySelector('.miles');
+                    const stockEl = card.querySelector('.stock');
+                    const imageEl = card.querySelector('.api-stock-img img');
+                    const linkEl = card.querySelector('.api-stock-href');
 
-                    // Extract year, model, mileage from title or details
-                    const yearMatch = title.match(/\b(19|20)\d{2}\b/);
-                    const year = yearMatch ? yearMatch[0] : '';
+                    const title = titleEl ? titleEl.textContent.trim() : '';
+                    const price = priceEl ? priceEl.textContent.trim() : '';
+                    const year = yearEl ? yearEl.textContent.replace('Year:', '').trim() : '';
+                    const location = locationEl ? locationEl.textContent.trim() : '';
+                    const mileage = mileageEl ? mileageEl.textContent.replace('Mileage:', '').trim() : '';
+                    const stock = stockEl ? stockEl.textContent.replace('Stock Number:', '').trim() : '';
+                    const image = imageEl ? imageEl.src : '';
+                    const link = linkEl ? linkEl.href : '';
 
-                    const mileageMatch = (title + ' ' + details).match(/(\d{1,3}(?:,\d{3})*)\s*(?:miles|mi)/i);
-                    const mileage = mileageMatch ? mileageMatch[1] : '';
+                    // Build details string from available info
+                    const details = [
+                        year ? `Year: ${year}` : '',
+                        mileage ? `Mileage: ${mileage}` : '',
+                        stock ? `Stock: ${stock}` : ''
+                    ].filter(Boolean).join(' | ');
 
-                    if (title || price) {
+                    if (title && price) {
                         listings.push({
-                            id: `rv-${index + 1}`,
+                            id: stock || `rv-${index + 1}`,
                             title,
                             year,
                             price,
@@ -72,7 +85,7 @@ const scrapeCruiseAmericaInventory = async () => {
                             mileage,
                             image,
                             details,
-                            url: window.location.href,
+                            url: link || window.location.href,
                             scrapedAt: new Date().toISOString(),
                         });
                     }
