@@ -34,15 +34,22 @@ const CruiseAmerica = () => {
 
     // Filter inventory when search changes
     useEffect(() => {
-        if (searchQuery.trim() === '') {
+        const query = searchQuery.trim();
+        if (!query) {
             setFilteredInventory(inventory);
-        } else {
-            const filtered = inventory.filter((rv) => {
-                const searchText = `${rv.title} ${rv.location} ${rv.price} ${rv.details}`.toLowerCase();
-                return searchText.includes(searchQuery.toLowerCase());
-            });
-            setFilteredInventory(filtered);
+            return;
         }
+
+        const lowerQuery = query.toLowerCase();
+        // Split by space to allow multi-term partial matching (e.g., "Phoenix Thor" matches "Thor... Phoenix")
+        const terms = lowerQuery.split(/\s+/).filter(term => term.length > 0);
+
+        const filtered = inventory.filter((rv) => {
+            const searchText = `${rv.title} ${rv.location} ${rv.price} ${rv.details} ${rv.id}`.toLowerCase();
+            // AND logic: All terms must be present in the text
+            return terms.every(term => searchText.includes(term));
+        });
+        setFilteredInventory(filtered);
     }, [searchQuery, inventory]);
 
     // Reset to page 1 when search changes

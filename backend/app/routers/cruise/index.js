@@ -51,6 +51,20 @@ router.get("/inventory/:id", async (req, res, next) => {
  * POST /api/cruise/chat
  * AI chat with RV context
  */
+/**
+ * Helper: Format inventory for AI context
+ * Creates a compact list of all available RVs
+ */
+const formatInventoryList = (inventory) => {
+    return inventory.map(item => {
+        return `- [ID: ${item.id}] ${item.year || ''} ${item.title} | ${item.price} | ${item.location} | ${item.details || ''}`;
+    }).join('\n');
+};
+
+/**
+ * POST /api/cruise/chat
+ * AI chat with RV context (Specific RV + Full Inventory Access)
+ */
 router.post("/chat", async (req, res, next) => {
     try {
         const { prompt, rvId, conversationHistory = [] } = req.body;
@@ -59,45 +73,71 @@ router.post("/chat", async (req, res, next) => {
             return Response(res, 400, "Prompt is required", {});
         }
 
-        // Get RV details if rvId is provided
-        let rvContext = "";
+        const inventory = await getInventory();
+        // Always prepare the full inventory list so the AI can suggest alternatives/comparisons
+        const fullInventoryListContext = formatInventoryList(inventory);
+
+        let specificContext = "";
+        let systemRoleContent = "";
+
         if (rvId) {
-            const inventory = await getInventory();
+            // SCENARIO 1: User is asking about a SPECIFIC RV
             const rv = inventory.find((item) => item.id === rvId);
 
             if (rv) {
-                rvContext = `
-You are assisting with the following Cruise America RV:
+                specificContext = `
+CURRENTLY VIEWING (Primary Filter):
 - Title: ${rv.title}
 - Year: ${rv.year || 'N/A'}
 - Price: ${rv.price}
 - Location: ${rv.location}
 - Mileage: ${rv.mileage || 'N/A'}
 - Details: ${rv.details}
+- ID: ${rv.id}
 
-Use this information to provide accurate, helpful answers about this specific RV.
+INSTRUCTIONS:
+1. Answer questions primarily about the RV above.
+2. IF the user asks for comparisons ("is this the cheapest?", "do you have newer ones?"), use the VALID INVENTORY LIST below to answer.
 `;
+            } else {
+                // Fallback if ID not found
+                specificContext = "The specific RV requested could not be found. Please refer to the general inventory below.";
             }
+            systemRoleContent = `You are a helpful Cruise America sales assistant. The user is looking at a specific RV, but you have access to the full inventory for comparisons.`;
+
+        } else {
+            // SCENARIO 2: General Chat
+            specificContext = `
+CONTEXT:
+The user is browsing the main inventory page.
+`;
+            systemRoleContent = `You are a knowledgeable Cruise America inventory assistant. Help users find the perfect RV from the list below.`;
         }
 
-        // Create system message
+        // Create the System Message
         const systemMessage = {
             role: "system",
-            content: `You are a dedicated AI assistant for Cruise America, specializing in RV sales, rentals, and travel planning.
+            content: `${systemRoleContent}
 
-CONTEXT:
-${rvContext ? rvContext : "You are assisting a customer browsing the general inventory."}
+${specificContext}
 
-GUARDRAILS:
-1. You MUST ONLY answer questions related to:
-   - Cruise America inventory (RVs, motorhomes, trailers)
-   - RV features, specifications, and maintenance
-   - Content related to travel, camping, and road trips
-   - Cruise America services (financing, rentals, locations)
-2. If a user asks about anything else (politics, coding, math, general life advice), politey refuse and steer the conversation back to RVs and travel.
-3. Be helpful, professional, and enthusiastic.
+=== VALID INVENTORY LIST (Real-time Data) ===
+${fullInventoryListContext}
+============================================
 
-Your goal is to help customers find their dream RV or plan their perfect trip. Keep responses concise (under 200 words) unless detailed info is requested.`,
+GENERAL RULES:
+1. Be enthusiastic and professional.
+2. Keep responses concise (under 200 words).
+3. Always use the Real-time Data above. Do not hallucinate RVs.
+4. If recommending alternatives, mention their Price and Location.
+
+STRICT FORMATTING GUIDELINES:
+- Use **BULLET POINTS** for all lists of RVs or features.
+- Use **BOLD** for Key Details: **Price**, **Location**, **Stock Number**, **Year/Model**.
+- Structure your response with clear sections if needed (e.g., "Recommended Option:", "Alternative 1:", "Why this fits:").
+- Use emojis to make it visually appealing (e.g., 📍 for location, 💰 for price, 🚐 for vehicle).
+- Do NOT output Markdown code blocks (like code blocks), just plain text with formatting symbols.
+`
         };
 
         // Build conversation
@@ -112,8 +152,8 @@ Your goal is to help customers find their dream RV or plan their perfect trip. K
         const response = await openai.chat.completions.create({
             model: "gpt-4-turbo",
             messages: messages,
-            temperature: 0.7,
-            max_tokens: 500,
+            temperature: 0.5,
+            max_tokens: 800,
         });
 
         const aiResponse = response?.choices?.[0]?.message?.content || "";
@@ -145,7 +185,7 @@ router.post("/search", async (req, res, next) => {
 
         // Simple search across all fields
         const results = inventory.filter((rv) => {
-            const searchText = `${rv.title} ${rv.location} ${rv.price} ${rv.details}`.toLowerCase();
+            const searchText = `${rv.title} ${rv.location} ${rv.price} ${rv.details} `.toLowerCase();
             return searchText.includes(lowerQuery);
         });
 
