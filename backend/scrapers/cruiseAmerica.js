@@ -37,7 +37,7 @@ const scrapeCruiseAmericaInventory = async () => {
 
         // Wait for the inventory to load (adjust selector based on actual page structure)
         console.log("⏳ Waiting for inventory to load...");
-        await page.waitForTimeout(5000); // Give time for dynamic content
+        await new Promise(resolve => setTimeout(resolve, 5000)); // Give time for dynamic content
 
         // Extract RV data
         const rvData = await page.evaluate(() => {
