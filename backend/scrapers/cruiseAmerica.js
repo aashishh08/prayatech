@@ -12,8 +12,17 @@ const scrapeCruiseAmericaInventory = async () => {
         console.log("🚀 Starting Cruise America scraper...");
 
         browser = await puppeteer.launch({
-            headless: true,
-            args: ["--no-sandbox", "--disable-setuid-sandbox"],
+            headless: 'new',
+            args: [
+                '--no-sandbox',
+                '--disable-setuid-sandbox',
+                '--disable-dev-shm-usage',
+                '--disable-gpu',
+                '--no-first-run',
+                '--no-zygote',
+                '--single-process',
+                '--disable-accelerated-2d-canvas'
+            ],
         });
 
         const page = await browser.newPage();
