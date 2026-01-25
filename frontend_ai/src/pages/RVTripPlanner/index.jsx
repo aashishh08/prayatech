@@ -15,6 +15,23 @@ const RVTripPlanner = () => {
     const [loading, setLoading] = useState(false);
     const [tripResult, setTripResult] = useState(null);
     const [errorMessage, setErrorMessage] = useState('');
+    const [showContactModal, setShowContactModal] = useState(false);
+    const [contactForm, setContactForm] = useState({ name: '', email: '' });
+    const [contactSubmitted, setContactSubmitted] = useState(false);
+
+    const handleContactSubmit = (e) => {
+        e.preventDefault();
+        // Simulate API call
+        setTimeout(() => {
+            setContactSubmitted(true);
+        }, 1500);
+    };
+
+    const closeContactModal = () => {
+        setShowContactModal(false);
+        setContactSubmitted(false);
+        setContactForm({ name: '', email: '' });
+    };
 
     const tripTypes = [
         { value: 'leisure', label: '🌴 Leisure', icon: '🌴' },
@@ -229,7 +246,7 @@ const RVTripPlanner = () => {
                                     <strong>Why this RV?</strong>
                                     <p>{tripResult.recommendedRV.recommendationReason}</p>
                                 </div>
-                                <button className="contact-btn">Contact Sales</button>
+                                <button className="contact-btn" onClick={() => setShowContactModal(true)}>Contact Sales</button>
                             </div>
                         </div>
                     </div>
@@ -251,6 +268,55 @@ const RVTripPlanner = () => {
                         <button className="action-btn secondary" onClick={handleStartOver}>
                             🔄 Plan Another Trip
                         </button>
+                    </div>
+                </div>
+            )}
+            {/* Contact Modal */}
+            {showContactModal && (
+                <div className="modal-overlay">
+                    <div className="modal-content">
+                        <button className="close-modal" onClick={closeContactModal}>✕</button>
+
+                        {!contactSubmitted ? (
+                            <>
+                                <div className="modal-header">
+                                    <h2>Contact Sales</h2>
+                                    <p>Fill out your details and we'll get back to you regarding this RV.</p>
+                                </div>
+                                <form className="contact-form" onSubmit={handleContactSubmit}>
+                                    <div className="form-group" style={{ marginBottom: '1rem' }}>
+                                        <label>Full Name</label>
+                                        <input
+                                            type="text"
+                                            className="form-input"
+                                            required
+                                            value={contactForm.name}
+                                            onChange={(e) => setContactForm({ ...contactForm, name: e.target.value })}
+                                            placeholder="John Doe"
+                                        />
+                                    </div>
+                                    <div className="form-group" style={{ marginBottom: '1rem' }}>
+                                        <label>Email Address</label>
+                                        <input
+                                            type="email"
+                                            className="form-input"
+                                            required
+                                            value={contactForm.email}
+                                            onChange={(e) => setContactForm({ ...contactForm, email: e.target.value })}
+                                            placeholder="john@example.com"
+                                        />
+                                    </div>
+                                    <button type="submit" className="submit-btn" disabled={!contactForm.name || !contactForm.email}>Send Inquiry</button>
+                                </form>
+                            </>
+                        ) : (
+                            <div className="success-message">
+                                <span className="success-icon">✅</span>
+                                <h3>Thank You!</h3>
+                                <p>We have received your inquiry and will reach out soon.</p>
+                                <button className="submit-btn" onClick={closeContactModal} style={{ marginTop: '2rem' }}>Close</button>
+                            </div>
+                        )}
                     </div>
                 </div>
             )}

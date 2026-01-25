@@ -49,10 +49,23 @@ router.post("/generate-trip", async (req, res, next) => {
         // Step 1: Get RV inventory
         const inventory = await getInventory();
 
-        // Helper: Parse 'Sleeps X' from details string
-        const getCapacity = (details) => {
-            const match = details.match(/Sleeps\s+(\d+)/i);
-            return match ? parseInt(match[1], 10) : 0;
+        // Helper: Parse 'Sleeps X' from details string or infer from Title
+        const getCapacity = (rv) => {
+            // 1. Try regex from details
+            const match = rv.details.match(/Sleeps\s+(\d+)/i);
+            if (match) return parseInt(match[1], 10);
+
+            // 2. Infer from Common Cruise America Models in Title
+            const title = rv.title.toUpperCase();
+            if (title.includes('C-30') || title.includes('C30')) return 7; // Large
+            if (title.includes('C-25') || title.includes('C25')) return 5; // Standard
+            if (title.includes('C-19') || title.includes('C19')) return 3; // Compact
+            if (title.includes('T-17') || title.includes('T17')) return 3; // Truck Camper
+
+            // 3. Heuristic for others (like Tiffin 23TM)
+            if (title.includes('23TM') || title.includes('23')) return 4;
+
+            return null; // Unknown
         };
 
         const requestedTravelers = parseInt(travelers || 2, 10);
@@ -72,24 +85,21 @@ User Needs:
 
 Available RVs:
 ${inventory.map((rv, idx) => {
-            const caps = getCapacity(rv.details);
-            const capStatus = caps < requestedTravelers ? `(⚠️ Low Capacity: Sleeps ${caps})` : `(Capacity OK: Sleeps ${caps})`;
             return `${idx + 1}. [ID: ${rv.id}] ${rv.title} 
    - Location: ${rv.location} 
-   - Specs: ${rv.details} ${capStatus}
+   - Specs: ${rv.details}
    - Price: ${rv.price}`;
         }).join('\n')}
 
 Task:
 1. Identify the RV from the list above that is geographically CLOSEST to "${destination}". 
-   - PROXIMITY IS THE #1 PRIORITY. Even if capacity is low, pick the closest one.
-2. If the closest RV has insufficient capacity (marked "Low Capacity"), you MUST explicitly mention this in the 'reason'.
-   - Example: "This is the closest option, available in [Location], but note that it only sleeps [X]..."
+   - PROXIMITY IS THE #1 PRIORITY.
+2. Provide a compelling reason for this choice.
 
 Return ONLY a JSON object:
 {
   "recommendedRvId": "ID of the best RV",
-  "reason": "Explain the choice. Mentions proximity. MUST Include capacity warning if applicable."
+  "reason": "Explain the choice focusing on proximity and vehicle features."
 }`;
 
         const rvRecommendation = await openai.chat.completions.create({

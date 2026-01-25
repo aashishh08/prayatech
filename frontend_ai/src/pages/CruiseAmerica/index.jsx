@@ -13,10 +13,23 @@ const CruiseAmerica = () => {
     const [chatMessages, setChatMessages] = useState([]);
     const [chatInput, setChatInput] = useState('');
     const [chatLoading, setChatLoading] = useState(false);
+    const [chatOpen, setChatOpen] = useState(true);
+    const [currentPage, setCurrentPage] = useState(1);
+    const itemsPerPage = 12;
 
     // Fetch inventory on mount
     useEffect(() => {
         fetchInventory();
+    }, []);
+
+    // Initial welcome message
+    useEffect(() => {
+        setChatMessages([
+            {
+                role: 'assistant',
+                content: "Hi! I'm your Cruise America virtual assistant. I can help you find an RV or discuss your travel plans. How can I help you today?",
+            },
+        ]);
     }, []);
 
     // Filter inventory when search changes
@@ -31,6 +44,11 @@ const CruiseAmerica = () => {
             setFilteredInventory(filtered);
         }
     }, [searchQuery, inventory]);
+
+    // Reset to page 1 when search changes
+    useEffect(() => {
+        setCurrentPage(1);
+    }, [searchQuery, filteredInventory]);
 
     const fetchInventory = async () => {
         try {
@@ -96,7 +114,7 @@ const CruiseAmerica = () => {
     };
 
     const handleChatSend = async () => {
-        if (!chatInput.trim() || !selectedRV) return;
+        if (!chatInput.trim()) return;
 
         const userMessage = { role: 'user', content: chatInput };
         setChatMessages((prev) => [...prev, userMessage]);
@@ -106,7 +124,7 @@ const CruiseAmerica = () => {
         try {
             const response = await axios.post(`${CONFIG.BACKEND_URL}/cruise/chat`, {
                 prompt: chatInput,
-                rvId: selectedRV.id,
+                rvId: selectedRV?.id,
                 conversationHistory: chatMessages,
             });
 
@@ -124,6 +142,96 @@ const CruiseAmerica = () => {
         } finally {
             setChatLoading(false);
         }
+    };
+
+    // Pagination calculations
+    const totalPages = Math.ceil(filteredInventory.length / itemsPerPage);
+    const indexOfLastItem = currentPage * itemsPerPage;
+    const indexOfFirstItem = indexOfLastItem - itemsPerPage;
+    const currentItems = filteredInventory.slice(indexOfFirstItem, indexOfLastItem);
+
+    const handlePageChange = (pageNumber) => {
+        setCurrentPage(pageNumber);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    const renderPagination = () => {
+        const pages = [];
+        const maxVisiblePages = 5;
+
+        let startPage = Math.max(1, currentPage - Math.floor(maxVisiblePages / 2));
+        let endPage = Math.min(totalPages, startPage + maxVisiblePages - 1);
+
+        if (endPage - startPage < maxVisiblePages - 1) {
+            startPage = Math.max(1, endPage - maxVisiblePages + 1);
+        }
+
+        // Previous button
+        pages.push(
+            <button
+                key="prev"
+                onClick={() => handlePageChange(currentPage - 1)}
+                disabled={currentPage === 1}
+                className="pagination-btn"
+            >
+                ‹
+            </button>
+        );
+
+        // First page
+        if (startPage > 1) {
+            pages.push(
+                <button key={1} onClick={() => handlePageChange(1)} className="pagination-btn">
+                    1
+                </button>
+            );
+            if (startPage > 2) {
+                pages.push(<span key="dots1" className="pagination-dots">...</span>);
+            }
+        }
+
+        // Page numbers
+        for (let i = startPage; i <= endPage; i++) {
+            pages.push(
+                <button
+                    key={i}
+                    onClick={() => handlePageChange(i)}
+                    className={`pagination-btn ${currentPage === i ? 'active' : ''}`}
+                >
+                    {i}
+                </button>
+            );
+        }
+
+        // Last page
+        if (endPage < totalPages) {
+            if (endPage < totalPages - 1) {
+                pages.push(<span key="dots2" className="pagination-dots">...</span>);
+            }
+            pages.push(
+                <button
+                    key={totalPages}
+                    onClick={() => handlePageChange(totalPages)}
+                    className="pagination-btn"
+                >
+                    {totalPages}
+                </button>
+            );
+        }
+
+        // Next button
+        pages.push(
+            <button
+                key="next"
+                onClick={() => handlePageChange(currentPage + 1)}
+                disabled={currentPage === totalPages}
+                className="pagination-btn"
+            >
+                ›
+            </button>
+        );
+
+        return pages;
     };
 
     return (
@@ -156,7 +264,7 @@ const CruiseAmerica = () => {
             {/* Main Content */}
             <div className="main-content">
                 {/* Inventory Grid */}
-                <div className={`inventory-section ${selectedRV ? 'with-chat' : ''}`}>
+                <div className={`inventory-section ${chatOpen ? 'with-chat' : ''}`}>
                     {loading ? (
                         <div className="loading">Loading inventory...</div>
                     ) : filteredInventory.length === 0 ? (
@@ -167,44 +275,57 @@ const CruiseAmerica = () => {
                             </button>
                         </div>
                     ) : (
-                        <div className="rv-grid">
-                            {filteredInventory.map((rv) => (
-                                <div
-                                    key={rv.id}
-                                    className={`rv-card ${selectedRV?.id === rv.id ? 'selected' : ''}`}
-                                    onClick={() => handleRVClick(rv)}
-                                >
-                                    <div className="rv-image">
-                                        <img src={rv.image || 'https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=400'} alt={rv.title} />
-                                    </div>
-                                    <div className="rv-details">
-                                        <h3>{rv.title}</h3>
-                                        <div className="rv-info">
-                                            <span className="rv-price">{rv.price}</span>
-                                            <span className="rv-location">📍 {rv.location}</span>
+                        <>
+                            <div className="pagination-info">
+                                Showing {indexOfFirstItem + 1}-{Math.min(indexOfLastItem, filteredInventory.length)} of {filteredInventory.length} RVs
+                            </div>
+                            <div className="rv-grid">
+                                {currentItems.map((rv) => (
+                                    <div
+                                        key={rv.id}
+                                        className={`rv-card ${selectedRV?.id === rv.id ? 'selected' : ''}`}
+                                        onClick={() => handleRVClick(rv)}
+                                    >
+                                        <div className="rv-image">
+                                            <img src={rv.image || 'https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=400'} alt={rv.title} />
                                         </div>
-                                        {rv.mileage && <p className="rv-mileage">🛣️ {rv.mileage} miles</p>}
-                                        <p className="rv-specs">{rv.details}</p>
-                                        <button className="ask-ai-btn">💬 Ask AI</button>
+                                        <div className="rv-details">
+                                            <h3>{rv.title}</h3>
+                                            <div className="rv-info">
+                                                <span className="rv-price">{rv.price}</span>
+                                                <span className="rv-location">📍 {rv.location}</span>
+                                            </div>
+                                            {rv.mileage && <p className="rv-mileage">🛣️ {rv.mileage} miles</p>}
+                                            <p className="rv-specs">{rv.details}</p>
+                                        </div>
                                     </div>
+                                ))}
+                            </div>
+                            {totalPages > 1 && (
+                                <div className="pagination-container">
+                                    {renderPagination()}
                                 </div>
-                            ))}
-                        </div>
+                            )}
+                        </>
                     )}
                 </div>
 
-                {/* Chat Sidebar */}
-                {selectedRV && (
+                {/* Chat Sidebar - Always render based on state */}
+                {chatOpen && (
                     <div className="chat-sidebar">
                         <div className="chat-header">
                             <div className="chat-rv-info">
-                                <h3>🤖 AI Assistant</h3>
-                                <p className="chat-rv-title">{selectedRV.title}</p>
-                                <p className="chat-rv-meta">
-                                    {selectedRV.price} • {selectedRV.location}
+                                <h3>🤖 Virtual Assistant</h3>
+                                <p className="chat-rv-title">
+                                    {selectedRV ? selectedRV.title : "How can I help you today?"}
                                 </p>
+                                {selectedRV && (
+                                    <p className="chat-rv-meta">
+                                        {selectedRV.price} • {selectedRV.location}
+                                    </p>
+                                )}
                             </div>
-                            <button className="close-chat" onClick={() => setSelectedRV(null)}>
+                            <button className="close-chat" onClick={() => setChatOpen(false)}>
                                 ✕
                             </button>
                         </div>
@@ -237,6 +358,13 @@ const CruiseAmerica = () => {
                             </button>
                         </div>
                     </div>
+                )}
+
+                {/* Floating Chat Button */}
+                {!chatOpen && (
+                    <button className="chat-toggle-btn" onClick={() => setChatOpen(true)}>
+                        💬 Chat with AI
+                    </button>
                 )}
             </div>
         </div>

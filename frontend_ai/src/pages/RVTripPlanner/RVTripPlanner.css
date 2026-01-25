@@ -697,7 +697,8 @@
 
     .itinerary-content .activity-image-container {
         min-height: 220px;
-        order: -1; /* Image on top for mobile */
+        order: -1;
+        /* Image on top for mobile */
     }
 
     .itinerary-content h2 {
@@ -714,16 +715,16 @@
     .itinerary-section {
         padding: 2rem 1.5rem;
     }
-    
+
     .itinerary-content .activity-card {
         padding: 1.5rem;
     }
-    
+
     .itinerary-content .activity-info li {
         flex-direction: column;
         gap: 0.25rem;
     }
-    
+
     .itinerary-content .activity-info li strong {
         min-width: auto;
     }
@@ -813,5 +814,129 @@
 
     .planner-header h1 {
         font-size: 2.5rem;
+    }
+}
+
+/* Contact Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease;
+    backdrop-filter: blur(4px);
+}
+
+.modal-content {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 24px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    position: relative;
+    animation: fadeInUp 0.4s ease;
+}
+
+.modal-header h2 {
+    font-size: 1.8rem;
+    color: var(--text-dark);
+    margin: 0 0 0.5rem 0;
+}
+
+.modal-header p {
+    color: #6c757d;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.close-modal {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #a0aec0;
+    transition: color 0.2s;
+    padding: 0.5rem;
+    line-height: 1;
+}
+
+.close-modal:hover {
+    color: var(--text-dark);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-form .form-group {
+    margin-bottom: 0;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(252, 163, 17, 0.4);
+}
+
+.success-message {
+    text-align: center;
+    padding: 2rem 0;
+    animation: fadeIn 0.4s ease;
+}
+
+.success-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    display: block;
+    animation: bounce 1s cubic-bezier(0.28, 0.84, 0.42, 1);
+}
+
+.success-message h3 {
+    font-size: 1.8rem;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.success-message p {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+@keyframes bounce {
+    0% {
+        transform: scale(0);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
     }
 }
