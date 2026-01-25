@@ -451,11 +451,12 @@
 @media (max-width: 900px) {
   .main-content {
     flex-direction: column;
+    padding: 1rem;
   }
 
-  .inventory-section.with-chat {
-    flex: 1;
-    width: 100%;
+  .rv-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
   }
 
   .chat-sidebar {
@@ -465,9 +466,29 @@
     left: 0;
     top: auto;
     width: 100%;
-    height: 60vh;
+    height: 80vh;
+    /* Increased height for better mobile experience */
     border-radius: 20px 20px 0 0;
-    z-index: 100;
+    z-index: 2000;
+    box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.2);
+    animation: slideUpMobile 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @keyframes slideUpMobile {
+    from {
+      transform: translateY(100%);
+    }
+
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  .chat-toggle-btn {
+    bottom: 1.5rem;
+    right: 1.5rem;
+    padding: 0.8rem 1.2rem;
+    font-size: 1rem;
   }
 }
 
