@@ -17,7 +17,7 @@ const MainLayout = ({ children }) => {
   useEffect(() => {
     if (pass) {
       const decrptI = decrypt(pass);
-      if (decrptI === "vartik@travel_item") {
+      if (decrptI === "CruiseAmerica123") {
         setPasswordMatch(true);
       } else {
         setPasswordMatch(false);

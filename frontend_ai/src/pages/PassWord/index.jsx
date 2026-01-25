@@ -15,7 +15,7 @@ import { encrypt } from "utils/cryptojs";
 const PassWord = () => {
   const [password, setPassword] = useState("");
   const [error, setError] = useState(false);
-  let password_original = "vartik@travel_item";
+  let password_original = "CruiseAmerica123";
 
   const handlePassword = () => {
     if (password_original === password) {
