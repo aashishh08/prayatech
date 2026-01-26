@@ -23,6 +23,17 @@ router.post("/generate-trip", async (req, res, next) => {
             return text.replace(/```json\n?|```/g, '').trim();
         };
 
+        const cleanHTML = (text) => {
+            // 1. Try to extract content specifically between ```html ... ``` or ``` ... ```
+            // using a non-greedy match to ignore any trailing text like "This excerpt covers..."
+            const match = text.match(/```(?:html)?([\s\S]*?)```/i);
+            if (match && match[1]) {
+                return match[1].trim();
+            }
+            // 2. Fallback: If no code blocks found, performs a simple strip (legacy behavior)
+            return text.replace(/```(html)?\n?|```/g, '').trim();
+        };
+
         // Step 0: Validate Destination (US Only)
         const validationPrompt = `Determine if the destination "${destination}" is a location within the United States of America. 
         
@@ -186,7 +197,7 @@ Continue for all ${days} days. Ensure the HTML is valid and clean.`;
             max_tokens: 4000,
         });
 
-        const itineraryHTML = itineraryResponse.choices[0].message.content;
+        const itineraryHTML = cleanHTML(itineraryResponse.choices[0].message.content);
 
         // Step 4: Generate trip title and description
         const titlePrompt = `Create a catchy title and description for a ${days}-day RV trip to ${destination}.
