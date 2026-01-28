@@ -9,7 +9,7 @@
     "image": "https://www.cruiseamerica.com/media/13aa31mj/tr16_rbr_compressed2.jpg",
     "details": "Year: 2022 | Stock: 160005",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/coachmen-apex-16-travel-trailer?stockNumber=160005",
-    "scrapedAt": "2026-01-25T09:49:48.093Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "160007",
@@ -21,7 +21,7 @@
     "image": "https://www.cruiseamerica.com/media/13aa31mj/tr16_rbr_compressed2.jpg",
     "details": "Year: 2022 | Stock: 160007",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/coachmen-apex-16-travel-trailer?stockNumber=160007",
-    "scrapedAt": "2026-01-25T09:49:48.093Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "160013",
@@ -33,7 +33,7 @@
     "image": "https://www.cruiseamerica.com/media/13aa31mj/tr16_rbr_compressed2.jpg",
     "details": "Year: 2022 | Stock: 160013",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/coachmen-apex-16-travel-trailer?stockNumber=160013",
-    "scrapedAt": "2026-01-25T09:49:48.093Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "160017",
@@ -45,7 +45,7 @@
     "image": "https://www.cruiseamerica.com/media/13aa31mj/tr16_rbr_compressed2.jpg",
     "details": "Year: 2022 | Stock: 160017",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/coachmen-apex-16-travel-trailer?stockNumber=160017",
-    "scrapedAt": "2026-01-25T09:49:48.093Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "160021",
@@ -57,7 +57,7 @@
     "image": "https://www.cruiseamerica.com/media/13aa31mj/tr16_rbr_compressed2.jpg",
     "details": "Year: 2022 | Stock: 160021",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/coachmen-apex-16-travel-trailer?stockNumber=160021",
-    "scrapedAt": "2026-01-25T09:49:48.093Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "160072",
@@ -69,19 +69,19 @@
     "image": "https://www.cruiseamerica.com/media/13aa31mj/tr16_rbr_compressed2.jpg",
     "details": "Year: 2022 | Stock: 160072",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/coachmen-apex-16-travel-trailer?stockNumber=160072",
-    "scrapedAt": "2026-01-25T09:49:48.093Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258441",
     "title": "Tiffin Adventure 23TM",
     "year": "2020",
-    "price": "$28,495 USD",
+    "price": "$26,995 USD",
     "location": "Seattle (Everett)",
     "mileage": "150,805",
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 150,805 | Stock: 258441",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258441",
-    "scrapedAt": "2026-01-25T09:49:48.093Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258450",
@@ -93,7 +93,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 140,094 | Stock: 258450",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258450",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258101",
@@ -105,7 +105,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 142,685 | Stock: 258101",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258101",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258279",
@@ -117,7 +117,19 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 149,950 | Stock: 258279",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258279",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
+  },
+  {
+    "id": "258445",
+    "title": "Tiffin Adventure 23TM",
+    "year": "2020",
+    "price": "$29,495 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "135,760",
+    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
+    "details": "Year: 2020 | Mileage: 135,760 | Stock: 258445",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258445",
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258439",
@@ -129,7 +141,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 138,910 | Stock: 258439",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258439",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "851818",
@@ -141,7 +153,7 @@
     "image": "https://cruise.azureedge.net/cruise/images/sales/851818/20250606_111756[1].jpg",
     "details": "Year: 2020 | Mileage: 138,059 | Stock: 851818",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851818",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258206",
@@ -153,7 +165,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 142,670 | Stock: 258206",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258206",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258399",
@@ -165,7 +177,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 156,517 | Stock: 258399",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258399",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258394",
@@ -177,7 +189,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 149,937 | Stock: 258394",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258394",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258187",
@@ -189,7 +201,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 150,754 | Stock: 258187",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258187",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258205",
@@ -201,7 +213,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 153,655 | Stock: 258205",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258205",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258225",
@@ -213,7 +225,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 151,015 | Stock: 258225",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258225",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258052",
@@ -225,19 +237,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2019 | Mileage: 132,001 | Stock: 258052",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258052",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258445",
-    "title": "Tiffin Adventure 23TM",
-    "year": "2020",
-    "price": "$29,995 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "135,760",
-    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
-    "details": "Year: 2020 | Mileage: 135,760 | Stock: 258445",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258445",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "851796",
@@ -249,7 +249,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 146,330 | Stock: 851796",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851796",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "305899",
@@ -261,7 +261,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 157,773 | Stock: 305899",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305899",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "305914",
@@ -273,7 +273,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 155,722 | Stock: 305914",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305914",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "305917",
@@ -285,55 +285,19 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 145,138 | Stock: 305917",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305917",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
-    "id": "305882",
-    "title": "Winnebago Minnie Winnie 328QR",
+    "id": "258092",
+    "title": "Thor Majestic 23A",
     "year": "2020",
-    "price": "$30,995 USD",
+    "price": "$30,850 USD",
     "location": "Phoenix (Mesa)",
-    "mileage": "156,869",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 156,869 | Stock: 305882",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305882",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "305824",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$30,995 USD",
-    "location": "Salt Lake City",
-    "mileage": "152,578",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 152,578 | Stock: 305824",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305824",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "851842",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$30,995 USD",
-    "location": "Manassas",
-    "mileage": "144,303",
+    "mileage": "166,485",
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 144,303 | Stock: 851842",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851842",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "851845",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$30,995 USD",
-    "location": "Los Angeles (Carson)",
-    "mileage": "132,833",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 132,833 | Stock: 851845",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851845",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "details": "Year: 2020 | Mileage: 166,485 | Stock: 258092",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258092",
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258220",
@@ -345,7 +309,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 146,625 | Stock: 258220",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258220",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.521Z"
   },
   {
     "id": "258283",
@@ -357,7 +321,67 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 131,475 | Stock: 258283",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258283",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258284",
+    "title": "Winnebago Minnie Winnie 325AR",
+    "year": "2020",
+    "price": "$30,995 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "136,403",
+    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
+    "details": "Year: 2020 | Mileage: 136,403 | Stock: 258284",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258284",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "851842",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$30,995 USD",
+    "location": "Manassas",
+    "mileage": "144,303",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 144,303 | Stock: 851842",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851842",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "851845",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$30,995 USD",
+    "location": "Los Angeles (Carson)",
+    "mileage": "132,833",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 132,833 | Stock: 851845",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851845",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305824",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$30,995 USD",
+    "location": "Salt Lake City",
+    "mileage": "152,578",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 152,578 | Stock: 305824",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305824",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305882",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$30,995 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "156,869",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 156,869 | Stock: 305882",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305882",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305926",
@@ -369,7 +393,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 153,673 | Stock: 305926",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305926",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305932",
@@ -381,43 +405,19 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 153,536 | Stock: 305932",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305932",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "305978",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$30,995 USD",
-    "location": "Salt Lake City",
-    "mileage": "146,392",
-    "image": "https://cruise.azureedge.net/cruise/images/sales/305978/1.jpg",
-    "details": "Year: 2020 | Mileage: 146,392 | Stock: 305978",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305978",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305952",
     "title": "Winnebago Minnie Winnie 328QR",
     "year": "2020",
-    "price": "$31,350 USD",
+    "price": "$30,995 USD",
     "location": "Phoenix (Mesa)",
     "mileage": "152,035",
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 152,035 | Stock: 305952",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305952",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258092",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$31,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "166,485",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 166,485 | Stock: 258092",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258092",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258321",
@@ -429,19 +429,19 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 162,119 | Stock: 258321",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258321",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "258453",
-    "title": "Tiffin Adventure 23TM",
-    "year": "2020",
-    "price": "$31,495 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "129,900",
-    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
-    "details": "Year: 2020 | Mileage: 129,900 | Stock: 258453",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258453",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "id": "851775",
+    "title": "Thor Majestic 23A",
+    "year": "2019",
+    "price": "$31,350 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "136,493",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2019 | Mileage: 136,493 | Stock: 851775",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851775",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258444",
@@ -453,19 +453,31 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 129,100 | Stock: 258444",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258444",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "305838",
-    "title": "Winnebago Minnie Winnie 328QR",
+    "id": "258437",
+    "title": "Tiffin Adventure 23TM",
     "year": "2020",
-    "price": "$31,850 USD",
-    "location": "New York (Newburgh)",
-    "mileage": "135,656",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 135,656 | Stock: 305838",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305838",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "price": "$31,495 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "125,280",
+    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
+    "details": "Year: 2020 | Mileage: 125,280 | Stock: 258437",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258437",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258453",
+    "title": "Tiffin Adventure 23TM",
+    "year": "2020",
+    "price": "$31,495 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "129,900",
+    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
+    "details": "Year: 2020 | Mileage: 129,900 | Stock: 258453",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258453",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305887",
@@ -477,91 +489,31 @@
     "image": "https://cruise.azureedge.net/cruise/images/sales/305887/1.jpg",
     "details": "Year: 2020 | Mileage: 137,386 | Stock: 305887",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305887",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "851775",
-    "title": "Thor Majestic 23A",
-    "year": "2019",
+    "id": "305869",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
     "price": "$31,850 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "136,493",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2019 | Mileage: 136,493 | Stock: 851775",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851775",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258129",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$31,995 USD",
-    "location": "North Hamton",
-    "mileage": "135,081",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 135,081 | Stock: 258129",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258129",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258153",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$31,995 USD",
-    "location": "San Francisco (Newark)",
-    "mileage": "137,618",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 137,618 | Stock: 258153",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258153",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258432",
-    "title": "Tiffin Adventure 23TM",
-    "year": "2020",
-    "price": "$31,995 USD",
     "location": "Seattle (Everett)",
-    "mileage": "124,925",
-    "image": "https://cruise.azureedge.net/cruise/images/sales/258432/IMG_2955.jpg",
-    "details": "Year: 2020 | Mileage: 124,925 | Stock: 258432",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258432",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "mileage": "144,647",
+    "image": "https://cruise.azureedge.net/cruise/images/sales/305869/1.jpg",
+    "details": "Year: 2020 | Mileage: 144,647 | Stock: 305869",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305869",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "258437",
-    "title": "Tiffin Adventure 23TM",
-    "year": "2020",
-    "price": "$31,995 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "125,280",
-    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
-    "details": "Year: 2020 | Mileage: 125,280 | Stock: 258437",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258437",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "305912",
+    "id": "305838",
     "title": "Winnebago Minnie Winnie 328QR",
     "year": "2020",
-    "price": "$31,995 USD",
-    "location": "San Francisco (Newark)",
-    "mileage": "144,645",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 144,645 | Stock: 305912",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305912",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "305898",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$31,995 USD",
+    "price": "$31,850 USD",
     "location": "New York (Newburgh)",
-    "mileage": "139,407",
+    "mileage": "135,656",
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 139,407 | Stock: 305898",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305898",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "details": "Year: 2020 | Mileage: 135,656 | Stock: 305838",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305838",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305829",
@@ -573,7 +525,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 131,411 | Stock: 305829",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305829",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305783",
@@ -585,7 +537,19 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 135,125 | Stock: 305783",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305783",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258432",
+    "title": "Tiffin Adventure 23TM",
+    "year": "2020",
+    "price": "$31,995 USD",
+    "location": "Seattle (Everett)",
+    "mileage": "124,925",
+    "image": "https://cruise.azureedge.net/cruise/images/sales/258432/IMG_2955.jpg",
+    "details": "Year: 2020 | Mileage: 124,925 | Stock: 258432",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258432",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258458",
@@ -597,7 +561,55 @@
     "image": "https://cruise.azureedge.net/cruise/images/sales/258458/IMG_1835.jpg",
     "details": "Year: 2020 | Mileage: 120,874 | Stock: 258458",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258458",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258129",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$31,995 USD",
+    "location": "North Hamton",
+    "mileage": "135,081",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 135,081 | Stock: 258129",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258129",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258153",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$31,995 USD",
+    "location": "San Francisco (Newark)",
+    "mileage": "137,618",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 137,618 | Stock: 258153",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258153",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305898",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$31,995 USD",
+    "location": "New York (Newburgh)",
+    "mileage": "139,407",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 139,407 | Stock: 305898",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305898",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305995",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$31,995 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "140,319",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 140,319 | Stock: 305995",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305995",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305947",
@@ -609,7 +621,31 @@
     "image": "https://cruise.azureedge.net/cruise/images/sales/305947/1.jpg",
     "details": "Year: 2020 | Mileage: 134,660 | Stock: 305947",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305947",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305901",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$31,995 USD",
+    "location": "San Francisco (Newark)",
+    "mileage": "141,899",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 141,899 | Stock: 305901",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305901",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305912",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$31,995 USD",
+    "location": "San Francisco (Newark)",
+    "mileage": "144,645",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 144,645 | Stock: 305912",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305912",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305960",
@@ -621,7 +657,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 127,559 | Stock: 305960",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305960",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "307020",
@@ -633,31 +669,7 @@
     "image": "https://www.cruiseamerica.com/media/qy1nimys/1.jpg",
     "details": "Year: 2020 | Mileage: 115,380 | Stock: 307020",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-28tm?stockNumber=307020",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "305774",
-    "title": "Thor Majestic 28A",
-    "year": "2020",
-    "price": "$32,995 USD",
-    "location": "Manassas",
-    "mileage": "126,435",
-    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 126,435 | Stock: 305774",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305774",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "305800",
-    "title": "Thor Majestic 28A",
-    "year": "2020",
-    "price": "$32,995 USD",
-    "location": "Chicago (East Dundee)",
-    "mileage": "138,797",
-    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 138,797 | Stock: 305800",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305800",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305452",
@@ -669,7 +681,31 @@
     "image": "https://cruise.azureedge.net/cruise/images/sales/305452/1.jpg",
     "details": "Year: 2019 | Mileage: 118,759 | Stock: 305452",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305452",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305774",
+    "title": "Thor Majestic 28A",
+    "year": "2020",
+    "price": "$32,995 USD",
+    "location": "Manassas",
+    "mileage": "126,435",
+    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 126,435 | Stock: 305774",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305774",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305800",
+    "title": "Thor Majestic 28A",
+    "year": "2020",
+    "price": "$32,995 USD",
+    "location": "Chicago (East Dundee)",
+    "mileage": "138,797",
+    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 138,797 | Stock: 305800",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305800",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "851708",
@@ -681,7 +717,19 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2019 | Mileage: 130,481 | Stock: 851708",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851708",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258156",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$33,350 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "150,355",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 150,355 | Stock: 258156",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258156",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258263",
@@ -693,7 +741,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 153,029 | Stock: 258263",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258263",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258324",
@@ -705,7 +753,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 151,636 | Stock: 258324",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258324",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "306012",
@@ -717,7 +765,19 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 122,871 | Stock: 306012",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=306012",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258416",
+    "title": "Tiffin Adventure 23TM",
+    "year": "2020",
+    "price": "$33,495 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "118,264",
+    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
+    "details": "Year: 2020 | Mileage: 118,264 | Stock: 258416",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258416",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "851730",
@@ -729,43 +789,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2019 | Mileage: 122,903 | Stock: 851730",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851730",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "830856",
-    "title": "Thor Majestic 28A",
-    "year": "2019",
-    "price": "$33,995 USD",
-    "location": "Las Vegas (Henderson)",
-    "mileage": "114,958",
-    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
-    "details": "Year: 2019 | Mileage: 114,958 | Stock: 830856",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=830856",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258438",
-    "title": "Tiffin Adventure 23TM",
-    "year": "2020",
-    "price": "$33,995 USD",
-    "location": "Seattle (Everett)",
-    "mileage": "113,415",
-    "image": "https://cruise.azureedge.net/cruise/images/sales/258438/1.jpg",
-    "details": "Year: 2020 | Mileage: 113,415 | Stock: 258438",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258438",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258433",
-    "title": "Tiffin Adventure 23TM",
-    "year": "2020",
-    "price": "$33,995 USD",
-    "location": "Manassas",
-    "mileage": "110,685",
-    "image": "https://cruise.azureedge.net/cruise/images/sales/258433/1.jpg",
-    "details": "Year: 2020 | Mileage: 110,685 | Stock: 258433",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258433",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258406",
@@ -777,7 +801,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 111,719 | Stock: 258406",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258406",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258410",
@@ -789,7 +813,7 @@
     "image": "https://cruise.azureedge.net/cruise/images/sales/258410/IMG_1817.jpg",
     "details": "Year: 2020 | Mileage: 111,686 | Stock: 258410",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258410",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258412",
@@ -801,7 +825,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 113,132 | Stock: 258412",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258412",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258414",
@@ -813,7 +837,43 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 112,530 | Stock: 258414",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258414",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258433",
+    "title": "Tiffin Adventure 23TM",
+    "year": "2020",
+    "price": "$33,995 USD",
+    "location": "Manassas",
+    "mileage": "110,685",
+    "image": "https://cruise.azureedge.net/cruise/images/sales/258433/1.jpg",
+    "details": "Year: 2020 | Mileage: 110,685 | Stock: 258433",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258433",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258438",
+    "title": "Tiffin Adventure 23TM",
+    "year": "2020",
+    "price": "$33,995 USD",
+    "location": "Seattle (Everett)",
+    "mileage": "113,415",
+    "image": "https://cruise.azureedge.net/cruise/images/sales/258438/1.jpg",
+    "details": "Year: 2020 | Mileage: 113,415 | Stock: 258438",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258438",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258440",
+    "title": "Tiffin Adventure 23TM",
+    "year": "2020",
+    "price": "$33,995 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "110,937",
+    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
+    "details": "Year: 2020 | Mileage: 110,937 | Stock: 258440",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258440",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258451",
@@ -825,7 +885,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 114,110 | Stock: 258451",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258451",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305992",
@@ -837,7 +897,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 116,133 | Stock: 305992",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305992",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258331",
@@ -849,31 +909,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 146,881 | Stock: 258331",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258331",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258156",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$34,850 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "150,355",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 150,355 | Stock: 258156",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258156",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
-  },
-  {
-    "id": "258162",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$34,850 USD",
-    "location": "Los Angeles (Carson)",
-    "mileage": "145,508",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 145,508 | Stock: 258162",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258162",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258415",
@@ -885,7 +921,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 102,749 | Stock: 258415",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258415",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258418",
@@ -897,7 +933,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 104,007 | Stock: 258418",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258418",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258421",
@@ -909,7 +945,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 103,777 | Stock: 258421",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258421",
-    "scrapedAt": "2026-01-25T09:49:48.094Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258452",
@@ -921,7 +957,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 102,251 | Stock: 258452",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258452",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "851870",
@@ -933,7 +969,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 142,791 | Stock: 851870",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851870",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258353",
@@ -945,19 +981,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 141,524 | Stock: 258353",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258353",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "258364",
-    "title": "Winnebago Minnie Winnie 325AR",
-    "year": "2020",
-    "price": "$35,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "143,423",
-    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
-    "details": "Year: 2020 | Mileage: 143,423 | Stock: 258364",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258364",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258323",
@@ -969,7 +993,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 143,316 | Stock: 258323",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258323",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258310",
@@ -981,19 +1005,19 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 142,775 | Stock: 258310",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258310",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "258236",
+    "id": "258364",
     "title": "Winnebago Minnie Winnie 325AR",
     "year": "2020",
     "price": "$35,350 USD",
-    "location": "Manassas",
-    "mileage": "140,171",
+    "location": "Phoenix (Mesa)",
+    "mileage": "143,423",
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
-    "details": "Year: 2020 | Mileage: 140,171 | Stock: 258236",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258236",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "details": "Year: 2020 | Mileage: 143,423 | Stock: 258364",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258364",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258120",
@@ -1005,7 +1029,19 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 144,058 | Stock: 258120",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258120",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258122",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$35,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "140,360",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 140,360 | Stock: 258122",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258122",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258405",
@@ -1017,19 +1053,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 108,377 | Stock: 258405",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258405",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "258440",
-    "title": "Tiffin Adventure 23TM",
-    "year": "2020",
-    "price": "$35,495 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "110,937",
-    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
-    "details": "Year: 2020 | Mileage: 110,937 | Stock: 258440",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258440",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258448",
@@ -1041,7 +1065,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 107,045 | Stock: 258448",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258448",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "306010",
@@ -1053,31 +1077,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 156,521 | Stock: 306010",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=306010",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "306003",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$36,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "150,270",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 150,270 | Stock: 306003",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=306003",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "306006",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$36,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "150,253",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 150,253 | Stock: 306006",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=306006",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "306014",
@@ -1089,31 +1089,31 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 151,611 | Stock: 306014",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=306014",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "305903",
+    "id": "306003",
     "title": "Winnebago Minnie Winnie 328QR",
     "year": "2020",
     "price": "$36,350 USD",
     "location": "Phoenix (Mesa)",
-    "mileage": "154,835",
+    "mileage": "150,270",
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 154,835 | Stock: 305903",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305903",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "details": "Year: 2020 | Mileage: 150,270 | Stock: 306003",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=306003",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "305975",
+    "id": "306006",
     "title": "Winnebago Minnie Winnie 328QR",
     "year": "2020",
     "price": "$36,350 USD",
     "location": "Phoenix (Mesa)",
-    "mileage": "153,013",
+    "mileage": "150,253",
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 153,013 | Stock: 305975",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305975",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "details": "Year: 2020 | Mileage: 150,253 | Stock: 306006",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=306006",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305956",
@@ -1125,31 +1125,43 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 153,510 | Stock: 305956",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305956",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "305823",
+    "id": "305975",
     "title": "Winnebago Minnie Winnie 328QR",
     "year": "2020",
     "price": "$36,350 USD",
     "location": "Phoenix (Mesa)",
-    "mileage": "152,062",
+    "mileage": "153,013",
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 152,062 | Stock: 305823",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305823",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "details": "Year: 2020 | Mileage: 153,013 | Stock: 305975",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305975",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "305833",
+    "id": "305984",
     "title": "Winnebago Minnie Winnie 328QR",
     "year": "2020",
     "price": "$36,350 USD",
     "location": "Phoenix (Mesa)",
-    "mileage": "152,070",
+    "mileage": "151,325",
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 152,070 | Stock: 305833",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305833",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "details": "Year: 2020 | Mileage: 151,325 | Stock: 305984",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305984",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305903",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$36,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "154,835",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 154,835 | Stock: 305903",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305903",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305803",
@@ -1161,7 +1173,55 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 154,315 | Stock: 305803",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305803",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305823",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$36,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "152,062",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 152,062 | Stock: 305823",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305823",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305795",
+    "title": "Thor Majestic 28A",
+    "year": "2020",
+    "price": "$36,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "154,615",
+    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 154,615 | Stock: 305795",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305795",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305799",
+    "title": "Thor Majestic 28A",
+    "year": "2020",
+    "price": "$36,350 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "150,898",
+    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 150,898 | Stock: 305799",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305799",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305833",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$36,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "152,070",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 152,070 | Stock: 305833",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305833",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258425",
@@ -1173,7 +1233,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 96,880 | Stock: 258425",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258425",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258402",
@@ -1185,31 +1245,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 98,439 | Stock: 258402",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258402",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "258284",
-    "title": "Winnebago Minnie Winnie 325AR",
-    "year": "2020",
-    "price": "$36,850 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "136,403",
-    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
-    "details": "Year: 2020 | Mileage: 136,403 | Stock: 258284",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258284",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "258122",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$36,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "140,360",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 140,360 | Stock: 258122",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258122",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258131",
@@ -1221,19 +1257,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 137,019 | Stock: 258131",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258131",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "258230",
-    "title": "Winnebago Minnie Winnie 325AR",
-    "year": "2020",
-    "price": "$36,850 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "136,855",
-    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
-    "details": "Year: 2020 | Mileage: 136,855 | Stock: 258230",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258230",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258248",
@@ -1245,7 +1269,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 137,679 | Stock: 258248",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258248",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258256",
@@ -1257,7 +1281,19 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 136,642 | Stock: 258256",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258256",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258230",
+    "title": "Winnebago Minnie Winnie 325AR",
+    "year": "2020",
+    "price": "$36,850 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "136,855",
+    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
+    "details": "Year: 2020 | Mileage: 136,855 | Stock: 258230",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258230",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258163",
@@ -1269,7 +1305,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 139,445 | Stock: 258163",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258163",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258175",
@@ -1281,19 +1317,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 137,539 | Stock: 258175",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258175",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "851805",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$36,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "140,172",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 140,172 | Stock: 851805",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851805",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "851843",
@@ -1305,7 +1329,19 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 135,412 | Stock: 851843",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851843",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "851805",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$36,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "140,172",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 140,172 | Stock: 851805",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851805",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258459",
@@ -1317,7 +1353,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 94,210 | Stock: 258459",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258459",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258447",
@@ -1329,19 +1365,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 92,008 | Stock: 258447",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258447",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "258422",
-    "title": "Tiffin Adventure 23TM",
-    "year": "2020",
-    "price": "$36,995 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "90,963",
-    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
-    "details": "Year: 2020 | Mileage: 90,963 | Stock: 258422",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258422",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258408",
@@ -1353,31 +1377,19 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 92,406 | Stock: 258408",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258408",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "258357",
-    "title": "Winnebago Minnie Winnie 325AR",
+    "id": "258422",
+    "title": "Tiffin Adventure 23TM",
     "year": "2020",
-    "price": "$37,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "134,891",
-    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
-    "details": "Year: 2020 | Mileage: 134,891 | Stock: 258357",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258357",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "258292",
-    "title": "Winnebago Minnie Winnie 325AR",
-    "year": "2020",
-    "price": "$37,350 USD",
-    "location": "Chicago (East Dundee)",
-    "mileage": "131,394",
-    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
-    "details": "Year: 2020 | Mileage: 131,394 | Stock: 258292",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258292",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "price": "$36,995 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "90,963",
+    "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
+    "details": "Year: 2020 | Mileage: 90,963 | Stock: 258422",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258422",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258396",
@@ -1389,19 +1401,31 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 132,553 | Stock: 258396",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258396",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "258266",
+    "id": "258357",
     "title": "Winnebago Minnie Winnie 325AR",
     "year": "2020",
     "price": "$37,350 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "133,820",
+    "location": "Phoenix (Mesa)",
+    "mileage": "134,891",
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
-    "details": "Year: 2020 | Mileage: 133,820 | Stock: 258266",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258266",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "details": "Year: 2020 | Mileage: 134,891 | Stock: 258357",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258357",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "258292",
+    "title": "Winnebago Minnie Winnie 325AR",
+    "year": "2020",
+    "price": "$37,350 USD",
+    "location": "Chicago (East Dundee)",
+    "mileage": "131,394",
+    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
+    "details": "Year: 2020 | Mileage: 131,394 | Stock: 258292",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258292",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258231",
@@ -1413,19 +1437,19 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 133,128 | Stock: 258231",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258231",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "851778",
-    "title": "Thor Majestic 23A",
-    "year": "2019",
+    "id": "258266",
+    "title": "Winnebago Minnie Winnie 325AR",
+    "year": "2020",
     "price": "$37,350 USD",
     "location": "Orlando (Kissimmee)",
-    "mileage": "106,359",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2019 | Mileage: 106,359 | Stock: 851778",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851778",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "mileage": "133,820",
+    "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
+    "details": "Year: 2020 | Mileage: 133,820 | Stock: 258266",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258266",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258104",
@@ -1437,7 +1461,31 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 131,512 | Stock: 258104",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258104",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "851778",
+    "title": "Thor Majestic 23A",
+    "year": "2019",
+    "price": "$37,350 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "106,359",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2019 | Mileage: 106,359 | Stock: 851778",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851778",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "830791",
+    "title": "Thor Majestic 28A",
+    "year": "2019",
+    "price": "$37,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "111,226",
+    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
+    "details": "Year: 2019 | Mileage: 111,226 | Stock: 830791",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=830791",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "851811",
@@ -1449,7 +1497,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 132,989 | Stock: 851811",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851811",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "851826",
@@ -1461,7 +1509,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 130,280 | Stock: 851826",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851826",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305761",
@@ -1473,67 +1521,7 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 147,728 | Stock: 305761",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305761",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305816",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$37,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "149,135",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 149,135 | Stock: 305816",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305816",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305802",
-    "title": "Thor Majestic 28A",
-    "year": "2020",
-    "price": "$37,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "149,324",
-    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 149,324 | Stock: 305802",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305802",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305784",
-    "title": "Thor Majestic 28A",
-    "year": "2020",
-    "price": "$37,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "148,607",
-    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 148,607 | Stock: 305784",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305784",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305799",
-    "title": "Thor Majestic 28A",
-    "year": "2020",
-    "price": "$37,850 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "150,898",
-    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 150,898 | Stock: 305799",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305799",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305922",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$37,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "147,062",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 147,062 | Stock: 305922",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305922",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305890",
@@ -1545,7 +1533,55 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 146,586 | Stock: 305890",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305890",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305784",
+    "title": "Thor Majestic 28A",
+    "year": "2020",
+    "price": "$37,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "148,607",
+    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 148,607 | Stock: 305784",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305784",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305816",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$37,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "149,135",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 149,135 | Stock: 305816",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305816",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305802",
+    "title": "Thor Majestic 28A",
+    "year": "2020",
+    "price": "$37,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "149,324",
+    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 149,324 | Stock: 305802",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305802",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305922",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$37,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "147,062",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 147,062 | Stock: 305922",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305922",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305933",
@@ -1557,19 +1593,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 145,003 | Stock: 305933",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305933",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305984",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$37,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "151,325",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 151,325 | Stock: 305984",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305984",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305990",
@@ -1581,7 +1605,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 146,807 | Stock: 305990",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305990",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305957",
@@ -1593,19 +1617,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 144,128 | Stock: 305957",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305957",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305995",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$38,350 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "140,319",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 140,319 | Stock: 305995",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305995",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "306013",
@@ -1617,67 +1629,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 142,545 | Stock: 306013",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=306013",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305844",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$38,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "141,848",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 141,848 | Stock: 305844",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305844",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305854",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$38,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "143,875",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 143,875 | Stock: 305854",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305854",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305901",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$38,350 USD",
-    "location": "San Francisco (Newark)",
-    "mileage": "141,899",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 141,899 | Stock: 305901",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305901",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305836",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$38,350 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "141,619",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 141,619 | Stock: 305836",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305836",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305764",
-    "title": "Thor Majestic 28A",
-    "year": "2020",
-    "price": "$38,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "141,389",
-    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 141,389 | Stock: 305764",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305764",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305775",
@@ -1689,7 +1641,7 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 143,830 | Stock: 305775",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305775",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305778",
@@ -1701,7 +1653,55 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 143,784 | Stock: 305778",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305778",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305854",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$38,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "143,875",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 143,875 | Stock: 305854",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305854",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305836",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$38,350 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "141,619",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 141,619 | Stock: 305836",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305836",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305844",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$38,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "141,848",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 141,848 | Stock: 305844",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305844",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305764",
+    "title": "Thor Majestic 28A",
+    "year": "2020",
+    "price": "$38,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "141,389",
+    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 141,389 | Stock: 305764",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305764",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258446",
@@ -1713,7 +1713,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 86,173 | Stock: 258446",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258446",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "851835",
@@ -1725,7 +1725,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 129,004 | Stock: 851835",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851835",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "851821",
@@ -1737,19 +1737,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 126,917 | Stock: 851821",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851821",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "830791",
-    "title": "Thor Majestic 28A",
-    "year": "2019",
-    "price": "$38,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "111,226",
-    "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
-    "details": "Year: 2019 | Mileage: 111,226 | Stock: 830791",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=830791",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258375",
@@ -1761,7 +1749,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 128,677 | Stock: 258375",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258375",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258419",
@@ -1773,7 +1761,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 82,478 | Stock: 258419",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258419",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258420",
@@ -1785,7 +1773,7 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 83,901 | Stock: 258420",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258420",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258456",
@@ -1797,7 +1785,19 @@
     "image": "https://www.cruiseamerica.com/media/4pvn2czz/cruise-america-tiffin-adventure-23tm-1.jpg",
     "details": "Year: 2020 | Mileage: 83,282 | Stock: 258456",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/tiffin-adventure-23tm?stockNumber=258456",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "851816",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$39,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "120,339",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 120,339 | Stock: 851816",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851816",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "255804",
@@ -1809,7 +1809,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2019 | Mileage: 98,664 | Stock: 255804",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=255804",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "258242",
@@ -1821,7 +1821,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 120,297 | Stock: 258242",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258242",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "307220",
@@ -1833,7 +1833,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2021 | Mileage: 161,473 | Stock: 307220",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=307220",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305994",
@@ -1845,19 +1845,19 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 136,754 | Stock: 305994",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305994",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
-    "id": "305826",
+    "id": "305931",
     "title": "Winnebago Minnie Winnie 328QR",
     "year": "2020",
     "price": "$39,850 USD",
     "location": "Phoenix (Mesa)",
-    "mileage": "136,320",
+    "mileage": "136,512",
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 136,320 | Stock: 305826",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305826",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "details": "Year: 2020 | Mileage: 136,512 | Stock: 305931",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305931",
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
   },
   {
     "id": "305913",
@@ -1869,7 +1869,19 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 139,780 | Stock: 305913",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305913",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.522Z"
+  },
+  {
+    "id": "305826",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$39,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "136,320",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 136,320 | Stock: 305826",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305826",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305871",
@@ -1881,19 +1893,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 135,939 | Stock: 305871",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305871",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305848",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$40,350 USD",
-    "location": "Denver (Frederick)",
-    "mileage": "131,060",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 131,060 | Stock: 305848",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305848",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305870",
@@ -1905,7 +1905,19 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 134,646 | Stock: 305870",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305870",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "305848",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$40,350 USD",
+    "location": "Denver (Frederick)",
+    "mileage": "131,060",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 131,060 | Stock: 305848",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305848",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305988",
@@ -1917,19 +1929,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 131,294 | Stock: 305988",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305988",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305931",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$40,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "136,512",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 136,512 | Stock: 305931",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305931",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200032",
@@ -1941,31 +1941,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 149,800 | Stock: 200032",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200032",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "851812",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$40,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "118,626",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 118,626 | Stock: 851812",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851812",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "851816",
-    "title": "Thor Majestic 23A",
-    "year": "2020",
-    "price": "$40,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "120,339",
-    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
-    "details": "Year: 2020 | Mileage: 120,339 | Stock: 851816",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851816",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "851825",
@@ -1977,7 +1953,19 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 116,495 | Stock: 851825",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851825",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "851812",
+    "title": "Thor Majestic 23A",
+    "year": "2020",
+    "price": "$40,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "118,626",
+    "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
+    "details": "Year: 2020 | Mileage: 118,626 | Stock: 851812",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851812",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "830795",
@@ -1989,7 +1977,7 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2019 | Mileage: 92,238 | Stock: 830795",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=830795",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "258354",
@@ -2001,7 +1989,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 112,908 | Stock: 258354",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258354",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200029",
@@ -2013,7 +2001,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 142,188 | Stock: 200029",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200029",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305852",
@@ -2025,43 +2013,19 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 127,270 | Stock: 305852",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305852",
-    "scrapedAt": "2026-01-25T09:49:48.095Z"
-  },
-  {
-    "id": "305856",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$42,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "121,714",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 121,714 | Stock: 305856",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305856",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "305879",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$42,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "122,701",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 122,701 | Stock: 305879",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305879",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305822",
     "title": "Winnebago Minnie Winnie 328QR",
     "year": "2020",
-    "price": "$42,350 USD",
+    "price": "$41,850 USD",
     "location": "New York (Newburgh)",
     "mileage": "126,327",
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 126,327 | Stock: 305822",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305822",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305804",
@@ -2073,7 +2037,43 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 122,995 | Stock: 305804",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305804",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "305841",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$42,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "120,841",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 120,841 | Stock: 305841",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305841",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "305856",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$42,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "121,714",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 121,714 | Stock: 305856",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305856",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "305879",
+    "title": "Winnebago Minnie Winnie 328QR",
+    "year": "2020",
+    "price": "$42,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "122,701",
+    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
+    "details": "Year: 2020 | Mileage: 122,701 | Stock: 305879",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305879",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200030",
@@ -2085,7 +2085,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 138,509 | Stock: 200030",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200030",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "307120",
@@ -2097,7 +2097,19 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2021 | Mileage: 148,687 | Stock: 307120",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=307120",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "200008",
+    "title": "Thor Majestic 19G",
+    "year": "2022",
+    "price": "$42,850 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "136,049",
+    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
+    "details": "Year: 2022 | Mileage: 136,049 | Stock: 200008",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200008",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200027",
@@ -2109,19 +2121,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 133,970 | Stock: 200027",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200027",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "200008",
-    "title": "Thor Majestic 19G",
-    "year": "2022",
-    "price": "$43,350 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "136,049",
-    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
-    "details": "Year: 2022 | Mileage: 136,049 | Stock: 200008",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200008",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "851866",
@@ -2133,7 +2133,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 104,590 | Stock: 851866",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=851866",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "258222",
@@ -2145,19 +2145,7 @@
     "image": "https://www.cruiseamerica.com/media/55cjge1h/cruise-america-winnebago-minnie-winnie-23ar-1.jpg",
     "details": "Year: 2020 | Mileage: 103,837 | Stock: 258222",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-325ar?stockNumber=258222",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "305841",
-    "title": "Winnebago Minnie Winnie 328QR",
-    "year": "2020",
-    "price": "$43,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "120,841",
-    "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
-    "details": "Year: 2020 | Mileage: 120,841 | Stock: 305841",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305841",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305948",
@@ -2169,7 +2157,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 113,240 | Stock: 305948",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305948",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200004",
@@ -2181,7 +2169,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 129,217 | Stock: 200004",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200004",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "258123",
@@ -2193,7 +2181,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 95,466 | Stock: 258123",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258123",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "258178",
@@ -2205,19 +2193,7 @@
     "image": "https://www.cruiseamerica.com/media/p10hjsvl/cruise_thor_motor_coach_majestic_23a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 94,380 | Stock: 258178",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-23a?stockNumber=258178",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "200017",
-    "title": "Thor Majestic 19G",
-    "year": "2022",
-    "price": "$45,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "120,673",
-    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
-    "details": "Year: 2022 | Mileage: 120,673 | Stock: 200017",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200017",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200021",
@@ -2229,7 +2205,31 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 121,081 | Stock: 200021",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200021",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "200015",
+    "title": "Thor Majestic 19G",
+    "year": "2022",
+    "price": "$45,350 USD",
+    "location": "Salt Lake City",
+    "mileage": "120,308",
+    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
+    "details": "Year: 2022 | Mileage: 120,308 | Stock: 200015",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200015",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "200017",
+    "title": "Thor Majestic 19G",
+    "year": "2022",
+    "price": "$45,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "120,673",
+    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
+    "details": "Year: 2022 | Mileage: 120,673 | Stock: 200017",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200017",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200035",
@@ -2241,7 +2241,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 122,536 | Stock: 200035",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200035",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200048",
@@ -2253,7 +2253,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 122,720 | Stock: 200048",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200048",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305813",
@@ -2265,43 +2265,7 @@
     "image": "https://www.cruiseamerica.com/media/bcigesxc/cruise-america-winnebago-minnie-winnie-28qr-1.jpg",
     "details": "Year: 2020 | Mileage: 106,733 | Stock: 305813",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/winnebago-minnie-winnie-328qr?stockNumber=305813",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "200015",
-    "title": "Thor Majestic 19G",
-    "year": "2022",
-    "price": "$46,850 USD",
-    "location": "Salt Lake City",
-    "mileage": "120,308",
-    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
-    "details": "Year: 2022 | Mileage: 120,308 | Stock: 200015",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200015",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "200014",
-    "title": "Thor Majestic 19G",
-    "year": "2022",
-    "price": "$47,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "113,719",
-    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
-    "details": "Year: 2022 | Mileage: 113,719 | Stock: 200014",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200014",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "200053",
-    "title": "Thor Majestic 19G",
-    "year": "2022",
-    "price": "$47,350 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "114,589",
-    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
-    "details": "Year: 2022 | Mileage: 114,589 | Stock: 200053",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200053",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200045",
@@ -2313,7 +2277,19 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 113,304 | Stock: 200045",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200045",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "200053",
+    "title": "Thor Majestic 19G",
+    "year": "2022",
+    "price": "$47,350 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "114,589",
+    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
+    "details": "Year: 2022 | Mileage: 114,589 | Stock: 200053",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200053",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200040",
@@ -2325,7 +2301,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 114,479 | Stock: 200040",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200040",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200041",
@@ -2337,55 +2313,31 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 112,596 | Stock: 200041",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200041",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "200042",
-    "title": "Thor Majestic 19G",
-    "year": "2022",
-    "price": "$48,850 USD",
-    "location": "Orlando (Kissimmee)",
-    "mileage": "108,016",
-    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
-    "details": "Year: 2022 | Mileage: 108,016 | Stock: 200042",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200042",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200025",
     "title": "Thor Majestic 19G",
     "year": "2022",
-    "price": "$48,850 USD",
+    "price": "$47,350 USD",
     "location": "Manassas",
     "mileage": "110,383",
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 110,383 | Stock: 200025",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200025",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
-    "id": "200028",
+    "id": "200014",
     "title": "Thor Majestic 19G",
     "year": "2022",
-    "price": "$48,850 USD",
+    "price": "$47,350 USD",
     "location": "Phoenix (Mesa)",
-    "mileage": "109,440",
+    "mileage": "113,719",
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
-    "details": "Year: 2022 | Mileage: 109,440 | Stock: 200028",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200028",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
-  },
-  {
-    "id": "200047",
-    "title": "Thor Majestic 19G",
-    "year": "2022",
-    "price": "$48,850 USD",
-    "location": "Phoenix (Mesa)",
-    "mileage": "107,681",
-    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
-    "details": "Year: 2022 | Mileage: 107,681 | Stock: 200047",
-    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200047",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "details": "Year: 2022 | Mileage: 113,719 | Stock: 200014",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200014",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200018",
@@ -2397,7 +2349,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 108,281 | Stock: 200018",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200018",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200019",
@@ -2409,7 +2361,43 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 109,770 | Stock: 200019",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200019",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "200042",
+    "title": "Thor Majestic 19G",
+    "year": "2022",
+    "price": "$48,850 USD",
+    "location": "Orlando (Kissimmee)",
+    "mileage": "108,016",
+    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
+    "details": "Year: 2022 | Mileage: 108,016 | Stock: 200042",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200042",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "200028",
+    "title": "Thor Majestic 19G",
+    "year": "2022",
+    "price": "$48,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "109,440",
+    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
+    "details": "Year: 2022 | Mileage: 109,440 | Stock: 200028",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200028",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
+  },
+  {
+    "id": "200047",
+    "title": "Thor Majestic 19G",
+    "year": "2022",
+    "price": "$48,850 USD",
+    "location": "Phoenix (Mesa)",
+    "mileage": "107,681",
+    "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
+    "details": "Year: 2022 | Mileage: 107,681 | Stock: 200047",
+    "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200047",
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200010",
@@ -2421,7 +2409,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 108,441 | Stock: 200010",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200010",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200003",
@@ -2433,7 +2421,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 101,164 | Stock: 200003",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200003",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200031",
@@ -2445,7 +2433,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 104,896 | Stock: 200031",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200031",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "305766",
@@ -2457,7 +2445,7 @@
     "image": "https://www.cruiseamerica.com/media/ld4ctwtu/cruise_thor_motor_coach_majestic_28a_1_1280x960.jpg",
     "details": "Year: 2020 | Mileage: 92,137 | Stock: 305766",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-28a?stockNumber=305766",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200050",
@@ -2469,7 +2457,7 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 87,323 | Stock: 200050",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200050",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   },
   {
     "id": "200043",
@@ -2481,6 +2469,6 @@
     "image": "https://www.cruiseamerica.com/media/xogjysf4/cruise_thor_motor_coach_majestic-19g_1_1280x960.jpg",
     "details": "Year: 2022 | Mileage: 78,711 | Stock: 200043",
     "url": "https://www.cruiseamerica.com/buy-used-rvs/rv-sales-inventory-usa/thor-majestic-19g?stockNumber=200043",
-    "scrapedAt": "2026-01-25T09:49:48.096Z"
+    "scrapedAt": "2026-01-28T05:18:40.523Z"
   }
 ]

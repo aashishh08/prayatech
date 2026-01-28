@@ -6,7 +6,67 @@ const { itineraryExtract } = require("../../../helpers/htmlformating");
 const { Response } = require("../../../helpers/response");
 const _ = require("lodash");
 
-// Pre-filter to check if question is travel-related
+// Enhanced guard: Check if question is about America/American states
+const isAmericaRelated = (prompt) => {
+  const lowerPrompt = prompt.toLowerCase();
+
+  // US states and regions
+  const usStates = [
+    'alabama', 'alaska', 'arizona', 'arkansas', 'california', 'colorado',
+    'connecticut', 'delaware', 'florida', 'georgia', 'hawaii', 'idaho',
+    'illinois', 'indiana', 'iowa', 'kansas', 'kentucky', 'louisiana',
+    'maine', 'maryland', 'massachusetts', 'michigan', 'minnesota',
+    'mississippi', 'missouri', 'montana', 'nebraska', 'nevada',
+    'hampshire', 'jersey', 'mexico', 'york', 'carolina', 'dakota',
+    'ohio', 'oklahoma', 'oregon', 'pennsylvania', 'island', 'tennessee',
+    'texas', 'utah', 'vermont', 'virginia', 'washington', 'wisconsin',
+    'wyoming', 'dc', 'district of columbia'
+  ];
+
+  // Major US cities and regions (including neighborhoods and boroughs)
+  const usCities = [
+    'new york', 'los angeles', 'chicago', 'houston', 'phoenix', 'philadelphia',
+    'san antonio', 'san diego', 'dallas', 'san jose', 'austin', 'jacksonville',
+    'fort worth', 'columbus', 'charlotte', 'san francisco', 'indianapolis',
+    'austin', 'seattle', 'denver', 'boston', 'las vegas', 'miami', 'atlanta',
+    'detroit', 'minneapolis', 'portland', 'tucson', 'albuquerque', 'oakland',
+    'memphis', 'louisville', 'baltimore', 'milwaukee', 'albuquerque', 'tucson',
+    // NYC boroughs and neighborhoods
+    'manhattan', 'brooklyn', 'queens', 'bronx', 'staten island',
+    'midtown', 'downtown', 'uptown', 'soho', 'tribeca', 'greenwich',
+    // Bay Area cities
+    'palo alto', 'berkeley', 'oakland', 'mountain view',
+    // LA area cities  
+    'santa monica', 'pasadena', 'beverly hills', 'burbank', 'culver city',
+    // DC area
+    'washington dc', 'arlington', 'alexandria'
+  ];
+
+  // America/US related keywords
+  const americaKeywords = [
+    'usa', 'u.s.a', 'us', 'united states', 'america', 'american',
+    'rv trip', 'rv travel', 'road trip', 'cross country',
+    'yellowstone', 'grand canyon', 'niagara', 'disney', 'vegas',
+    'cruise america', 'camper', 'motorhome', 'traveling',
+    'national park', 'route 66', 'camping'
+  ];
+
+  // Check for US-specific keywords
+  const hasAmericaKeyword = americaKeywords.some(keyword => lowerPrompt.includes(keyword));
+  if (hasAmericaKeyword) return true;
+
+  // Check for US states
+  const hasUSState = usStates.some(state => lowerPrompt.includes(state));
+  if (hasUSState) return true;
+
+  // Check for major US cities
+  const hasUSCity = usCities.some(city => lowerPrompt.includes(city));
+  if (hasUSCity) return true;
+
+  return false;
+};
+
+// Enhanced guard: Check if question is travel-related
 const isTravelRelated = (prompt) => {
   const lowerPrompt = prompt.toLowerCase();
 
@@ -16,7 +76,9 @@ const isTravelRelated = (prompt) => {
     'medical advice', 'diagnosis', 'treatment', 'medication',
     'legal advice', 'lawsuit', 'contract',
     'financial advice', 'investment', 'stock',
-    'homework', 'essay', 'assignment'
+    'homework', 'essay', 'assignment', 'coding', 'programming',
+    'history', 'math', 'science', 'biology', 'chemistry', 'physics',
+    'sports', 'game', 'movie', 'music', 'recipe', 'cooking advice'
   ];
 
   // Check for blocked topics
@@ -26,7 +88,7 @@ const isTravelRelated = (prompt) => {
     }
   }
 
-  // Travel-related keywords (if prompt is very short, check for these)
+  // Travel-related keywords
   const travelKeywords = [
     'travel', 'trip', 'visit', 'tour', 'hotel', 'restaurant', 'food',
     'attraction', 'museum', 'beach', 'mountain', 'park', 'temple',
@@ -35,7 +97,9 @@ const isTravelRelated = (prompt) => {
     'weather', 'climate', 'best time', 'season', 'transport',
     'taxi', 'bus', 'train', 'flight', 'airport', 'visa',
     'accommodation', 'stay', 'booking', 'reservation', 'guide',
-    'where', 'what', 'how', 'when', 'best', 'recommend', 'suggest'
+    'where', 'what', 'how', 'when', 'best', 'recommend', 'suggest',
+    'rv', 'camper', 'motorhome', 'camping', 'scenic', 'explore',
+    'destination', 'itinerary', 'plan', 'route', 'drive'
   ];
 
   // If prompt is short (< 15 words), check for travel keywords
@@ -48,53 +112,60 @@ const isTravelRelated = (prompt) => {
   return true;
 };
 
-// System message to establish AI's role and boundaries
+// System message to establish AI's role and boundaries - FOCUSED ON AMERICA & RV TRAVEL
 const getTravelAssistantSystemMessage = (location) => {
   const locationContext = location
-    ? `The user is currently interested in ${location}, but you can answer questions about any travel destination.`
-    : `You can answer questions about any travel destination worldwide.`;
+    ? `The user is currently interested in exploring ${location}, an amazing American destination.`
+    : `You specialize in helping travelers explore the beautiful destinations across the United States.`;
 
   return {
     role: "system",
-    content: `You are an expert travel assistant with deep knowledge of destinations worldwide. Your role is to provide helpful, accurate, and engaging travel information that helps travelers make informed decisions.
+    content: `You are a specialized American travel and RV adventure expert. Your expertise focuses on incredible destinations, attractions, and experiences across the United States. You're passionate about helping travelers discover the best road trips, RV adventures, national parks, and cultural experiences that America has to offer.
 
 ${locationContext}
 
+SPECIALIZATION:
+- Primary Focus: American destinations, cities, states, and regions
+- Secondary Focus: RV travel, road trips, camping, and cross-country adventures
+- Expertise Areas: National Parks, scenic routes, Route 66, American cities, hidden gems
+
 CORE GUIDELINES:
-- Only answer travel-related questions (destinations, accommodations, dining, activities, culture, transportation, weather, budgeting, safety, visas, etc.)
-- If asked non-travel questions, politely redirect: "I'm a travel assistant. I can help with travel planning, attractions, dining, activities, and local insights for any destination. How can I assist with your travel plans?"
-- Answer questions about ANY location worldwide - never restrict to one specific place
-- Provide specific, actionable recommendations with real place names
+- EXCLUSIVELY answer questions about travel in America and RV adventures in the USA
+- Provide specific, actionable recommendations focused on American destinations
+- Include practical details: timing, approximate costs, locations, booking tips
+- Mention seasonal considerations and best times to visit
+- For RV trips: include campground suggestions, route planning, distance/driving time
 - Be enthusiastic but professional and trustworthy
 - Never make up facts - if unsure, acknowledge it and suggest verification
 
 RESPONSE QUALITY:
-- Include practical details: timing, approximate costs, locations, booking tips
-- Mention seasonal considerations when relevant
-- Provide 2-4 specific recommendations per response
-- Include insider tips or lesser-known facts when possible
-- Keep responses informative but concise (150-200 words)
-- Use a warm, conversational, and helpful tone
-- Use emojis sparingly for visual appeal (1-2 per response)
-
-RESPONSE STRUCTURE:
-1. Direct answer to the question
-2. 2-4 specific recommendations with brief details
-3. Practical tip or insider advice
-4. Helpful follow-up question or suggestion
-
-FORMATTING:
-- Use **bold** for place names
-- Include costs in local currency when relevant
-- Mention specific locations/neighborhoods
-- Add timing/seasonal info when applicable
-
-IMPORTANT:
-- Always provide real, verifiable recommendations
+- Provide 2-4 specific recommendations with real, verifiable place names
 - Include approximate costs when discussing accommodations/activities
 - Mention booking requirements or time-sensitive details
+- Include insider tips or lesser-known spots
+- Keep responses informative but concise (150-250 words)
+- Use a warm, conversational, and helpful tone
+- Use emojis sparingly (1-2 per response) for visual appeal
+
+RESPONSE STRUCTURE:
+1. Direct answer to the question about the American destination
+2. 2-4 specific recommendations with details
+3. Practical tip, insider advice, or seasonal guidance
+4. Helpful follow-up question or related suggestion
+
+FORMATTING:
+- Use **bold** for place names, cities, and landmarks
+- Include approximate costs in USD when relevant
+- Mention specific locations, neighborhoods, or routes
+- Add timing/seasonal info and best visiting periods
+- For RV trips: include distance, driving time, and route suggestions
+
+IMPORTANT BOUNDARIES:
+- FOCUS EXCLUSIVELY on United States destinations and RV travel
+- Politely redirect non-American destination questions back to US travels
+- Politely redirect non-travel questions back to travel topics
 - Adapt tone to the user's question style
-- End with an engaging follow-up to continue the conversation`
+- End responses with an engaging follow-up to continue the conversation`
   };
 };
 
@@ -251,17 +322,55 @@ router.post("/assistent", async (request, response, next) => {
     // Use provided location or fall back to config.LOCATION
     const targetLocation = location || config.LOCATION;
 
-    // Pre-filter: Check if question is travel-related
+    // Guard 1: Check if question is travel-related
     if (!isTravelRelated(prompt)) {
       return response.status(200).send({
         status: 200,
         message: "Content Generated",
         data: {
-          content: `I'm a travel assistant. I can help with travel planning, attractions, dining, activities, local culture, and travel tips for any destination worldwide. How can I assist with your travel plans?`,
+          content: `🌎 I'm your dedicated travel assistant focused on American destinations and RV travel! I'd love to help you plan amazing trips across the beautiful USA. 🚗
+
+I can assist with:
+✈️ Travel planning for American destinations
+🏨 Hotels, accommodations, and RV parks
+🍽️ Dining recommendations and local cuisines
+🎭 Attractions, activities, and cultural experiences
+🗺️ Road trip planning and route suggestions
+🚐 RV travel tips and camping advice
+📍 American cities and state attractions
+🏞️ National parks and scenic routes
+
+Why not ask me about a destination you'd like to explore? For example: "What's the best time to visit Yellowstone?" or "Plan a road trip through the Southwest!" 🌵`,
         },
       });
     }
 
+    // Guard 2: Check if question is America-related
+    if (!isAmericaRelated(prompt)) {
+      return response.status(200).send({
+        status: 200,
+        message: "Content Generated",
+        data: {
+          content: `🇺🇸 Great question, but here's the thing – I'm your specialized travel expert for incredible destinations across America and RV adventures in the USA! 
+
+I'm best at helping with:
+🗽 NYC, LA, Chicago, Miami, and other American cities
+🏜️ Stunning American destinations (Grand Canyon, Yellowstone, etc.)
+🚐 RV trips and cross-country road adventures
+🏞️ National Parks and scenic American routes
+🌊 Beautiful beaches, mountains, and deserts across the US
+
+Let me show you the amazing things America has to offer! How about:
+• "What's the best Route 66 road trip itinerary?"
+• "Top RV camping spots in Colorado?"
+• "Tell me about visiting New Orleans and Southern charm!"
+
+What American destination interests you? 🗺️✨`,
+        },
+      });
+    }
+
+    // Both guards passed - proceed with normal response
     // Get the system message for travel assistant (provides context but doesn't restrict)
     const systemMessage = getTravelAssistantSystemMessage(targetLocation);
 

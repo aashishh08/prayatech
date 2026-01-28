@@ -169,7 +169,7 @@ const CruiseAmerica = () => {
 
             const aiMessage = {
                 role: 'assistant',
-                content: response.data?.data?.response || 'Sorry, I could not generate a response.',
+                content: response.data?.data?.content || response.data?.data?.response || 'Sorry, I could not generate a response.',
             };
             setChatMessages((prev) => [...prev, aiMessage]);
         } catch (error) {

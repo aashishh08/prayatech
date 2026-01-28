@@ -6,6 +6,116 @@ const OpenAI = require("openai");
 const { config } = require("../../../config/config");
 const tripPlannerRouter = require("./tripPlanner");
 
+// ============ GUARDS FOR AMERICA & RV TRAVEL ============
+
+// Enhanced guard: Check if question is about America/American states
+const isAmericaRelated = (prompt) => {
+  const lowerPrompt = prompt.toLowerCase();
+
+  // US states and regions
+  const usStates = [
+    'alabama', 'alaska', 'arizona', 'arkansas', 'california', 'colorado',
+    'connecticut', 'delaware', 'florida', 'georgia', 'hawaii', 'idaho',
+    'illinois', 'indiana', 'iowa', 'kansas', 'kentucky', 'louisiana',
+    'maine', 'maryland', 'massachusetts', 'michigan', 'minnesota',
+    'mississippi', 'missouri', 'montana', 'nebraska', 'nevada',
+    'hampshire', 'jersey', 'mexico', 'york', 'carolina', 'dakota',
+    'ohio', 'oklahoma', 'oregon', 'pennsylvania', 'island', 'tennessee',
+    'texas', 'utah', 'vermont', 'virginia', 'washington', 'wisconsin',
+    'wyoming', 'dc', 'district of columbia'
+  ];
+
+  // Major US cities and regions (including neighborhoods and boroughs)
+  const usCities = [
+    'new york', 'los angeles', 'chicago', 'houston', 'phoenix', 'philadelphia',
+    'san antonio', 'san diego', 'dallas', 'san jose', 'austin', 'jacksonville',
+    'fort worth', 'columbus', 'charlotte', 'san francisco', 'indianapolis',
+    'austin', 'seattle', 'denver', 'boston', 'las vegas', 'miami', 'atlanta',
+    'detroit', 'minneapolis', 'portland', 'tucson', 'albuquerque', 'oakland',
+    'memphis', 'louisville', 'baltimore', 'milwaukee', 'albuquerque', 'tucson',
+    // NYC boroughs and neighborhoods
+    'manhattan', 'brooklyn', 'queens', 'bronx', 'staten island',
+    'midtown', 'downtown', 'uptown', 'soho', 'tribeca', 'greenwich',
+    // Bay Area cities
+    'palo alto', 'berkeley', 'oakland', 'mountain view',
+    // LA area cities
+    'santa monica', 'pasadena', 'beverly hills', 'burbank', 'culver city',
+    // DC area
+    'washington dc', 'arlington', 'alexandria'
+  ];
+
+  // America/US related keywords
+  const americaKeywords = [
+    'usa', 'u.s.a', 'us', 'united states', 'america', 'american',
+    'rv trip', 'rv travel', 'road trip', 'cross country',
+    'yellowstone', 'grand canyon', 'niagara', 'disney', 'vegas',
+    'cruise america', 'camper', 'motorhome', 'traveling',
+    'national park', 'route 66', 'camping'
+  ];
+
+  // Check for US-specific keywords
+  const hasAmericaKeyword = americaKeywords.some(keyword => lowerPrompt.includes(keyword));
+  if (hasAmericaKeyword) return true;
+
+  // Check for US states
+  const hasUSState = usStates.some(state => lowerPrompt.includes(state));
+  if (hasUSState) return true;
+
+  // Check for major US cities
+  const hasUSCity = usCities.some(city => lowerPrompt.includes(city));
+  if (hasUSCity) return true;
+
+  return false;
+};
+
+// Enhanced guard: Check if question is travel/RV-related
+const isTravelRelated = (prompt) => {
+  const lowerPrompt = prompt.toLowerCase();
+
+  // Blocked topics (non-travel/RV)
+  const blockedTopics = [
+    'politics', 'political', 'election', 'government policy',
+    'medical advice', 'diagnosis', 'treatment', 'medication',
+    'legal advice', 'lawsuit', 'contract',
+    'financial advice', 'investment', 'stock',
+    'homework', 'essay', 'assignment', 'coding', 'programming',
+    'history', 'math', 'science', 'biology', 'chemistry', 'physics',
+    'sports', 'game', 'movie', 'music', 'recipe', 'cooking advice'
+  ];
+
+  // Check for blocked topics
+  for (const topic of blockedTopics) {
+    if (lowerPrompt.includes(topic)) {
+      return false;
+    }
+  }
+
+  // Travel-related keywords
+  const travelKeywords = [
+    'travel', 'trip', 'visit', 'tour', 'hotel', 'restaurant', 'food',
+    'attraction', 'museum', 'beach', 'mountain', 'park', 'temple',
+    'church', 'mosque', 'palace', 'castle', 'market', 'shopping',
+    'nightlife', 'bar', 'club', 'cafe', 'culture', 'festival',
+    'weather', 'climate', 'best time', 'season', 'transport',
+    'taxi', 'bus', 'train', 'flight', 'airport', 'visa',
+    'accommodation', 'stay', 'booking', 'reservation', 'guide',
+    'where', 'what', 'how', 'when', 'best', 'recommend', 'suggest',
+    'rv', 'camper', 'motorhome', 'camping', 'scenic', 'explore',
+    'destination', 'itinerary', 'plan', 'route', 'drive'
+  ];
+
+  // If prompt is short (< 15 words), check for travel keywords
+  const wordCount = lowerPrompt.split(' ').length;
+  if (wordCount < 15) {
+    return travelKeywords.some(keyword => lowerPrompt.includes(keyword));
+  }
+
+  // For longer prompts, assume travel-related unless blocked
+  return true;
+};
+
+// ============ END GUARDS ============
+
 /**
  * GET /api/cruise/inventory
  * Returns all RV inventory
@@ -71,6 +181,46 @@ router.post("/chat", async (req, res, next) => {
 
         if (!prompt) {
             return Response(res, 400, "Prompt is required", {});
+        }
+
+        // Guard 1: Check if question is travel-related
+        if (!isTravelRelated(prompt)) {
+            return Response(res, 200, "Content Generated", {
+                content: `🌎 I'm your dedicated Cruise America RV assistant! I specialize in helping you find the perfect RV for your American adventures. 🚗
+
+I can help with:
+✈️ Choosing the right RV for your needs
+🚐 Comparing different models and prices
+📍 Finding RV rental options in your area
+🏕️ Planning road trips across America
+💰 Understanding rental costs and features
+🗺️ Tips for RV travel in the USA
+🎒 Destinations perfect for RV adventures
+
+Let's find your perfect RV! What are you looking for? For example: "What RVs are available in California?" or "Which model is best for a family of 4?"`,
+            });
+        }
+
+        // Guard 2: Check if question is America-related
+        if (!isAmericaRelated(prompt)) {
+            return Response(res, 200, "Content Generated", {
+                content: `🇺🇸 Great question! I'm your specialized Cruise America RV assistant focused on helping you explore the beautiful United States with the perfect RV! 🚐
+
+I'm best at helping with:
+🗽 RV rentals for visiting major American cities
+🏜️ Road trips to stunning American destinations
+🚐 Finding RVs for cross-country adventures
+🏞️ National Parks RV travel and camping
+🌊 Coastal and scenic route explorations
+💰 RV rental options across the USA
+
+Let me show you amazing RV options for American adventures! Ask me:
+• "What RVs can I rent for Yellowstone?"
+• "Best RVs for a Grand Canyon road trip?"
+• "Which models are available in California?"
+
+What American RV adventure interests you? 🗺️✨`,
+            });
         }
 
         const inventory = await getInventory();

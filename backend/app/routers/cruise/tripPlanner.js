@@ -130,6 +130,11 @@ Trip Details:
 - Vehicle: ${recommendedRV?.title || 'RV'}
 - Duration: ${days} days
 
+CRITICAL INSTRUCTIONS:
+1. You MUST generate a full, detailed itinerary for ALL ${days} days. Do not stop after Day 1.
+2. Return ONLY raw HTML. Do not wrap in \`\`\`html or markdown blocks.
+3. Provide rich details for every activity.
+
 REQUIREMENTS:
 - Include 3-4 activities per day
 - Suggest RV-friendly campgrounds for each night
@@ -180,13 +185,13 @@ For each activity/stop, use this EXACT structure:
 Continue for all ${days} days. Ensure the HTML is valid and clean.`;
 
         const itineraryResponse = await openai.chat.completions.create({
-            model: "gpt-4-turbo",
+            model: "gpt-4o",
             messages: [{ role: "user", content: itineraryPrompt }],
             temperature: 0.7,
-            max_tokens: 4000,
+            max_tokens: 10000,
         });
 
-        const itineraryHTML = itineraryResponse.choices[0].message.content;
+        const itineraryHTML = itineraryResponse.choices[0].message.content.replace(/```html\n?|```/g, '').trim();
 
         // Step 4: Generate trip title and description
         const titlePrompt = `Create a catchy title and description for a ${days}-day RV trip to ${destination}.
